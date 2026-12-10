@@ -1,0 +1,6 @@
+# FB-0210 isolated desktop reproduction and regression
+Mac arm64; hidden Electron using the repository's precompiled UI page runtime, real SchedulerPage and ScheduleFormDialog, production createSchedulerMcpServer and SQLite-backed scheduler/ProjectAutomationLoader. The isolated project bot and provider/model catalogue are fixtures. Each scenario uses one unique project and paused schedule ID; no actual model call or automation execution. No normal profile, account, keyboard or mouse touched. Readback fields were selected from schedule_get and .cindy/automations/schedules.json; local filesystem paths omitted.
+- Before: tool sets model, file remains follow=true; only editing 17:30 → 18:15 clears explicit host route.
+- After: tool syncs both; GUI save/reload retains model, device, provider, effort and time; deliberate follow clears route and retains new time.
+- Legacy: reproduces existing divergent data by creating the fixture without the new project-sync port; fixed UI edits time and retains route, deliberate follow still works.
+- Compare the before editor just before the Save action with the after reopened editor. The readbacks show the persisted difference rather than inferring it from the display.
