@@ -1,0 +1,88 @@
+{
+  "platform": "macOS arm64, Electron offscreen, isolated mock keychain, synthetic Global account and loopback Pi provider",
+  "before": {
+    "desktop": "c5bf02f7abe979801c029b4d29561b34104d615f",
+    "host": "c5bf02f7abe979801c029b4d29561b34104d615f",
+    "companion": "bot_1796902991647_33977400-f7e8-4555-b1fe-d0c59d634032",
+    "session": "16a7eec0-f692-485e-9812-92e4b898703d",
+    "inputMarker": "FB0212-HIDDEN-96d2183d",
+    "actual": "maker:input:enqueue rejected UNSUPPORTED_CAPABILITY; model received no matching input"
+  },
+  "hostIntegrationRed": [
+    "b9b88a0f31933ffab9ddf4031068cbe6bbd82643",
+    "6548e9c1495791faf60cdd01d6759c05b0dab8ac"
+  ],
+  "after": {
+    "desktop": "96cc1cc2af368c12510bbeea42fd437517d2f31a",
+    "host": "96cc1cc2af368c12510bbeea42fd437517d2f31a",
+    "companions": [
+      {
+        "displayName": "FB0212 Twin A",
+        "id": "bot_1796902978586_900eec18-7289-486a-b99d-845bbe43f558",
+        "sessionId": "626e068e-0d9d-4109-a20a-a726336c15ec",
+        "hidden": true
+      },
+      {
+        "displayName": "FB0212 Twin B",
+        "id": "bot_1796902981693_12ad443a-6a4c-48d4-b798-350750a0c188",
+        "sessionId": "9dee1a9b-2bb2-4d89-8305-beeafdda2a50",
+        "hidden": false
+      }
+    ],
+    "persisted": [
+      {
+        "companion": "bot_1796902978586_900eec18-7289-486a-b99d-845bbe43f558",
+        "session": "626e068e-0d9d-4109-a20a-a726336c15ec",
+        "userMarker": "FB0212-EMBEDDED-f2ffeb9f",
+        "assistantReply": "Reply FB0212-EMBEDDED-f2ffeb9f"
+      },
+      {
+        "companion": "bot_1796902981693_12ad443a-6a4c-48d4-b798-350750a0c188",
+        "session": "9dee1a9b-2bb2-4d89-8305-beeafdda2a50",
+        "userMarker": "FB0212-VISIBLE-1b94eb77",
+        "assistantReply": "Reply FB0212-VISIBLE-1b94eb77"
+      },
+      {
+        "companion": "bot_1796902978586_900eec18-7289-486a-b99d-845bbe43f558",
+        "session": "626e068e-0d9d-4109-a20a-a726336c15ec",
+        "userMarker": "FB0212-HIDDEN-ab34b4fb",
+        "assistantReply": "Reply FB0212-HIDDEN-ab34b4fb"
+      },
+      {
+        "companion": "bot_1796902978586_900eec18-7289-486a-b99d-845bbe43f558",
+        "session": "626e068e-0d9d-4109-a20a-a726336c15ec",
+        "userMarker": "FB0212-ORDERA-86c975e5",
+        "assistantReply": "Reply FB0212-ORDERA-86c975e5"
+      },
+      {
+        "companion": "bot_1796902981693_12ad443a-6a4c-48d4-b798-350750a0c188",
+        "session": "9dee1a9b-2bb2-4d89-8305-beeafdda2a50",
+        "userMarker": "FB0212-ORDERB-896d8cab",
+        "assistantReply": "Reply FB0212-ORDERB-896d8cab"
+      },
+      {
+        "companion": "bot_1796902978586_900eec18-7289-486a-b99d-845bbe43f558",
+        "session": "626e068e-0d9d-4109-a20a-a726336c15ec",
+        "userMarker": "FB0212-FIRST-59e8d8b9",
+        "assistantReply": "Reply FB0212-FIRST-59e8d8b9"
+      },
+      {
+        "companion": "bot_1796902981693_12ad443a-6a4c-48d4-b798-350750a0c188",
+        "session": "9dee1a9b-2bb2-4d89-8305-beeafdda2a50",
+        "userMarker": "FB0212-SECOND-ca013c96",
+        "assistantReply": "Reply FB0212-SECOND-ca013c96"
+      }
+    ],
+    "providerResponseOrder": [
+      "FB0212-EMBEDDED-f2ffeb9f",
+      "FB0212-VISIBLE-1b94eb77",
+      "FB0212-HIDDEN-ab34b4fb",
+      "FB0212-ORDERA-86c975e5",
+      "FB0212-ORDERB-896d8cab",
+      "FB0212-SECOND-ca013c96",
+      "FB0212-FIRST-59e8d8b9"
+    ],
+    "crossSessionChecks": "Compared both session histories in both orders; each peer marker was absent from the other history.",
+    "reopened": "Restarted the client, opened A from Hidden, reread its original conversation and confirmed profile.hiddenAt."
+  }
+}
