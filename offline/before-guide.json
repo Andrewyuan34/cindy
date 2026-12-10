@@ -1,0 +1,239 @@
+{
+  "build": "before",
+  "entry": "guide",
+  "platform": "macOS hidden Electron",
+  "source": "synthetic Claude Code JSONL; fs.stat at exact test paths gates on loopback HTTP; SQLite import tables from Drizzle 0177 with foreign keys",
+  "observations": {
+    "preview": "欢迎使用 Cindy\n3\n导入已有内容\n4\n\n把这台电脑上已有的内容带进来\n\n下面是在这台电脑的其他 AI 工具里找到的内容。只读取原记录，不会改动它们。\n\n任务\n勾选最近的任务或按工具批量导入，接到 Cindy 接着做。\n逐个挑选\n导入\n最近活跃（4）\n按工具全部（4）\nFixture offline-A\nClaude Code · offline-A\n刚刚\nFixture offline-B\nClaude Code · offline-B\n1 分钟\nFixture drops\nClaude Code · drops\n2 分钟\nFixture local\nClaude Code · local\n3 分钟\n← 上一步\n跳过",
+    "initial": {
+      "k": "scan",
+      "t": 1796907324944,
+      "force": false,
+      "ms": 2439,
+      "items": [
+        [
+          "Fixture offline-A",
+          "offline-A",
+          null
+        ],
+        [
+          "Fixture offline-B",
+          "offline-B",
+          null
+        ],
+        [
+          "Fixture drops",
+          "drops",
+          false
+        ],
+        [
+          "Fixture local",
+          "local",
+          false
+        ],
+        [
+          "Fixture gone",
+          "gone",
+          true
+        ]
+      ]
+    },
+    "startedKeys": [
+      "offline-A",
+      "offline-B",
+      "drops",
+      "local"
+    ],
+    "afterStop": {
+      "job": {
+        "requestId": "8b1587af-c12a-4e9d-a1bd-28a7d013286e",
+        "status": "running",
+        "startedAt": 1796907325977,
+        "finishedAt": null,
+        "items": [
+          {
+            "key": "claude:aa000000-0000-4000-8000-000000000000",
+            "source": "claude",
+            "title": "Fixture offline-A",
+            "status": "running",
+            "step": "verify",
+            "messagesWritten": 1,
+            "mode": null,
+            "harness": "cc",
+            "issue": null,
+            "sessionId": "imp-claude-a6985546fca27390de1fcd32",
+            "harnessLabel": null
+          },
+          {
+            "key": "claude:aa000000-0000-4000-8000-000000000001",
+            "source": "claude",
+            "title": "Fixture offline-B",
+            "status": "running",
+            "step": "verify",
+            "messagesWritten": 1,
+            "mode": null,
+            "harness": "cc",
+            "issue": null,
+            "sessionId": "imp-claude-4df6398a8c27ed7e70e7adf0",
+            "harnessLabel": null
+          },
+          {
+            "key": "claude:aa000000-0000-4000-8000-000000000002",
+            "source": "claude",
+            "title": "Fixture drops",
+            "status": "queued",
+            "step": null,
+            "messagesWritten": 0,
+            "mode": null,
+            "harness": null,
+            "issue": null,
+            "sessionId": null
+          },
+          {
+            "key": "claude:aa000000-0000-4000-8000-000000000003",
+            "source": "claude",
+            "title": "Fixture local",
+            "status": "queued",
+            "step": null,
+            "messagesWritten": 0,
+            "mode": null,
+            "harness": null,
+            "issue": null,
+            "sessionId": null
+          }
+        ]
+      },
+      "sessions": [
+        {
+          "title": "Fixture offline-A",
+          "hidden": 1796907325979
+        },
+        {
+          "title": "Fixture offline-B",
+          "hidden": 1796907325981
+        }
+      ],
+      "messages": 6
+    },
+    "observedMs": 5513
+  },
+  "events": [
+    {
+      "k": "scan",
+      "t": 1796907324944,
+      "force": false,
+      "ms": 2439,
+      "items": [
+        [
+          "Fixture offline-A",
+          "offline-A",
+          null
+        ],
+        [
+          "Fixture offline-B",
+          "offline-B",
+          null
+        ],
+        [
+          "Fixture drops",
+          "drops",
+          false
+        ],
+        [
+          "Fixture local",
+          "local",
+          false
+        ],
+        [
+          "Fixture gone",
+          "gone",
+          true
+        ]
+      ]
+    },
+    {
+      "k": "start",
+      "t": 1796907325976,
+      "keys": [
+        "claude:aa000000-0000-4000-8000-000000000000",
+        "claude:aa000000-0000-4000-8000-000000000001",
+        "claude:aa000000-0000-4000-8000-000000000002",
+        "claude:aa000000-0000-4000-8000-000000000003"
+      ]
+    },
+    {
+      "k": "scan",
+      "t": 1796907326047,
+      "force": false,
+      "ms": 1,
+      "items": [
+        [
+          "Fixture offline-A",
+          "offline-A",
+          null
+        ],
+        [
+          "Fixture offline-B",
+          "offline-B",
+          null
+        ],
+        [
+          "Fixture drops",
+          "drops",
+          false
+        ],
+        [
+          "Fixture local",
+          "local",
+          false
+        ],
+        [
+          "Fixture gone",
+          "gone",
+          true
+        ]
+      ]
+    },
+    {
+      "k": "cancel",
+      "t": 1796907326215,
+      "id": "8b1587af-c12a-4e9d-a1bd-28a7d013286e"
+    }
+  ],
+  "directoryRequests": [
+    {
+      "n": "offline-A",
+      "started": false,
+      "at": 1796907322740,
+      "mode": "no-response",
+      "closed": 1796907324596
+    },
+    {
+      "n": "offline-B",
+      "started": false,
+      "at": 1796907322761,
+      "mode": "no-response",
+      "closed": 1796907324603
+    },
+    {
+      "n": "drops",
+      "started": false,
+      "at": 1796907324930,
+      "mode": "readable",
+      "responded": 1796907324931
+    },
+    {
+      "n": "offline-A",
+      "started": true,
+      "at": 1796907326019,
+      "mode": "no-response"
+    },
+    {
+      "n": "offline-B",
+      "started": true,
+      "at": 1796907326019,
+      "mode": "no-response"
+    }
+  ],
+  "pass": true
+}

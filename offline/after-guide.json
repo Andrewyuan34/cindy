@@ -1,0 +1,400 @@
+{
+  "build": "after",
+  "entry": "guide",
+  "platform": "macOS hidden Electron",
+  "source": "synthetic Claude Code JSONL; fs.stat at exact test paths gates on loopback HTTP; SQLite import tables from Drizzle 0177 with foreign keys",
+  "observations": {
+    "preview": "欢迎使用 Cindy\n3\n导入已有内容\n4\n\n把这台电脑上已有的内容带进来\n\n下面是在这台电脑的其他 AI 工具里找到的内容。只读取原记录，不会改动它们。\n\n任务\n勾选最近的任务或按工具批量导入，接到 Cindy 接着做。\n逐个挑选\n导入\n最近活跃（2）\n按工具全部（2）\nFixture drops\nClaude Code · drops\n2 分钟\nFixture local\nClaude Code · local\n3 分钟\n← 上一步\n跳过",
+    "initial": {
+      "k": "scan",
+      "t": 1796907324988,
+      "force": false,
+      "ms": 2484,
+      "items": [
+        [
+          "Fixture offline-A",
+          "offline-A",
+          null
+        ],
+        [
+          "Fixture offline-B",
+          "offline-B",
+          null
+        ],
+        [
+          "Fixture drops",
+          "drops",
+          false
+        ],
+        [
+          "Fixture local",
+          "local",
+          false
+        ],
+        [
+          "Fixture gone",
+          "gone",
+          true
+        ]
+      ]
+    },
+    "startedKeys": [
+      "drops",
+      "local"
+    ],
+    "afterStop": {
+      "job": {
+        "requestId": "217e389e-c076-47ae-9786-06f88eea27c0",
+        "status": "cancelled",
+        "startedAt": 1796907325999,
+        "finishedAt": 1796907326475,
+        "items": [
+          {
+            "key": "claude:aa000000-0000-4000-8000-000000000002",
+            "source": "claude",
+            "title": "Fixture drops",
+            "status": "cancelled",
+            "step": null,
+            "messagesWritten": 0,
+            "mode": null,
+            "harness": "cc",
+            "issue": null,
+            "sessionId": null,
+            "harnessLabel": null
+          },
+          {
+            "key": "claude:aa000000-0000-4000-8000-000000000003",
+            "source": "claude",
+            "title": "Fixture local",
+            "status": "ready",
+            "step": null,
+            "messagesWritten": 1,
+            "mode": "native",
+            "harness": "cc",
+            "issue": null,
+            "sessionId": "imp-claude-fd1934371b5d0f6f73f89ab3",
+            "harnessLabel": null
+          }
+        ]
+      },
+      "sessions": [
+        {
+          "title": "Fixture local",
+          "hidden": null
+        }
+      ],
+      "messages": 3
+    },
+    "stopMs": 9,
+    "groups": [
+      {
+        "label": "offline-A",
+        "checked": false
+      },
+      {
+        "label": "offline-B",
+        "checked": false
+      },
+      {
+        "label": "drops",
+        "checked": true
+      },
+      {
+        "label": "gone",
+        "checked": false
+      },
+      {
+        "label": "Atlas",
+        "checked": true
+      }
+    ],
+    "retry": {
+      "job": {
+        "requestId": "7ec28a6e-7793-493a-a9f4-6ce3ff04090f",
+        "status": "done",
+        "startedAt": 1796907335220,
+        "finishedAt": 1796907338401,
+        "items": [
+          {
+            "key": "claude:aa000000-0000-4000-8000-000000000002",
+            "source": "claude",
+            "title": "Fixture drops",
+            "status": "ready",
+            "step": null,
+            "messagesWritten": 1,
+            "mode": "native",
+            "harness": "cc",
+            "issue": null,
+            "sessionId": "imp-claude-ffa6ac7deb30c77092cc21d2",
+            "harnessLabel": null
+          },
+          {
+            "key": "claude:aa000000-0000-4000-8000-000000000005",
+            "source": "claude",
+            "title": "Fixture slow",
+            "status": "ready",
+            "step": null,
+            "messagesWritten": 1,
+            "mode": "native",
+            "harness": "cc",
+            "issue": null,
+            "sessionId": "imp-claude-a7d3b1f42cd53910f22df3ff",
+            "harnessLabel": null
+          }
+        ]
+      },
+      "sessions": [
+        {
+          "title": "Fixture drops",
+          "hidden": null
+        },
+        {
+          "title": "Fixture local",
+          "hidden": null
+        },
+        {
+          "title": "Fixture slow",
+          "hidden": null
+        }
+      ],
+      "messages": 9
+    }
+  },
+  "events": [
+    {
+      "k": "scan",
+      "t": 1796907324988,
+      "force": false,
+      "ms": 2484,
+      "items": [
+        [
+          "Fixture offline-A",
+          "offline-A",
+          null
+        ],
+        [
+          "Fixture offline-B",
+          "offline-B",
+          null
+        ],
+        [
+          "Fixture drops",
+          "drops",
+          false
+        ],
+        [
+          "Fixture local",
+          "local",
+          false
+        ],
+        [
+          "Fixture gone",
+          "gone",
+          true
+        ]
+      ]
+    },
+    {
+      "k": "start",
+      "t": 1796907325998,
+      "keys": [
+        "claude:aa000000-0000-4000-8000-000000000002",
+        "claude:aa000000-0000-4000-8000-000000000003"
+      ]
+    },
+    {
+      "k": "scan",
+      "t": 1796907326347,
+      "force": false,
+      "ms": 0,
+      "items": [
+        [
+          "Fixture offline-A",
+          "offline-A",
+          null
+        ],
+        [
+          "Fixture offline-B",
+          "offline-B",
+          null
+        ],
+        [
+          "Fixture drops",
+          "drops",
+          false
+        ],
+        [
+          "Fixture local",
+          "local",
+          false
+        ],
+        [
+          "Fixture gone",
+          "gone",
+          true
+        ]
+      ]
+    },
+    {
+      "k": "cancel",
+      "t": 1796907326467,
+      "id": "217e389e-c076-47ae-9786-06f88eea27c0"
+    },
+    {
+      "k": "finish",
+      "t": 1796907326476,
+      "status": "cancelled",
+      "items": [
+        [
+          "Fixture drops",
+          "cancelled",
+          null,
+          null,
+          0
+        ],
+        [
+          "Fixture local",
+          "ready",
+          null,
+          "native",
+          1
+        ]
+      ]
+    },
+    {
+      "k": "scan",
+      "t": 1796907334971,
+      "force": true,
+      "ms": 8163,
+      "items": [
+        [
+          "Fixture offline-A",
+          "offline-A",
+          null
+        ],
+        [
+          "Fixture offline-B",
+          "offline-B",
+          null
+        ],
+        [
+          "Fixture drops",
+          "drops",
+          false
+        ],
+        [
+          "Fixture gone",
+          "gone",
+          true
+        ],
+        [
+          "Fixture slow",
+          "Atlas",
+          false
+        ]
+      ]
+    },
+    {
+      "k": "start",
+      "t": 1796907335219,
+      "keys": [
+        "claude:aa000000-0000-4000-8000-000000000002",
+        "claude:aa000000-0000-4000-8000-000000000005"
+      ]
+    },
+    {
+      "k": "finish",
+      "t": 1796907338405,
+      "status": "done",
+      "items": [
+        [
+          "Fixture drops",
+          "ready",
+          null,
+          "native",
+          1
+        ],
+        [
+          "Fixture slow",
+          "ready",
+          null,
+          "native",
+          1
+        ]
+      ]
+    }
+  ],
+  "directoryRequests": [
+    {
+      "n": "offline-A",
+      "started": false,
+      "at": 1796907322709,
+      "mode": "no-response",
+      "closed": 1796907324582
+    },
+    {
+      "n": "offline-B",
+      "started": false,
+      "at": 1796907322727,
+      "mode": "no-response",
+      "closed": 1796907324591
+    },
+    {
+      "n": "drops",
+      "started": false,
+      "at": 1796907324881,
+      "mode": "readable",
+      "responded": 1796907324882
+    },
+    {
+      "n": "drops",
+      "started": true,
+      "at": 1796907326305,
+      "mode": "no-response",
+      "closed": 1796907326474
+    },
+    {
+      "n": "offline-B",
+      "started": true,
+      "at": 1796907326962,
+      "mode": "no-response",
+      "closed": 1796907331860
+    },
+    {
+      "n": "offline-A",
+      "started": true,
+      "at": 1796907326987,
+      "mode": "no-response",
+      "closed": 1796907331851
+    },
+    {
+      "n": "slow",
+      "started": true,
+      "at": 1796907331959,
+      "mode": "slow",
+      "responded": 1796907334961
+    },
+    {
+      "n": "drops",
+      "started": true,
+      "at": 1796907331975,
+      "mode": "readable",
+      "responded": 1796907331975
+    },
+    {
+      "n": "drops",
+      "started": true,
+      "at": 1796907335335,
+      "mode": "readable",
+      "responded": 1796907335335
+    },
+    {
+      "n": "slow",
+      "started": true,
+      "at": 1796907335366,
+      "mode": "slow",
+      "responded": 1796907338367
+    }
+  ],
+  "pass": true
+}
