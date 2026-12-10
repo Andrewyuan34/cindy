@@ -1,0 +1,300 @@
+{
+  "build": "final",
+  "entry": "home",
+  "platform": "macOS hidden Electron",
+  "source": "synthetic Claude Code JSONL; fs.stat at exact test paths gates on loopback HTTP; SQLite import tables from Drizzle 0177 with foreign keys; drops uses macOS mount_webdav without a stat shim, PROPFIND held until after the job has cancelled",
+  "observations": {
+    "preview": "把其他工具里最近的任务接过来继续\n\n在这台电脑上发现了最近的外部任务，只读导入，不会改动原工具记录。\n\nFixture drops\nClaude Code · drops\n2 分钟\nFixture local\nClaude Code · local\n3 分钟\n去设置挑选\n导入这 2 个最近任务",
+    "initial": {
+      "k": "scan",
+      "t": 1796908919354,
+      "force": false,
+      "ms": 2264,
+      "items": [
+        [
+          "Fixture offline-A",
+          "offline-A",
+          null
+        ],
+        [
+          "Fixture offline-B",
+          "offline-B",
+          null
+        ],
+        [
+          "Fixture drops",
+          "drops",
+          false
+        ],
+        [
+          "Fixture local",
+          "local",
+          false
+        ],
+        [
+          "Fixture gone",
+          "gone",
+          true
+        ]
+      ]
+    },
+    "startedKeys": [
+      "drops",
+      "local"
+    ],
+    "afterDeadline": {
+      "job": {
+        "requestId": "93ac13ee-92b0-4620-99d0-c98c81941d2d",
+        "status": "done",
+        "startedAt": 1796908919570,
+        "finishedAt": 1796908924593,
+        "items": [
+          {
+            "key": "claude:aa000000-0000-4000-8000-000000000002",
+            "source": "claude",
+            "title": "Fixture drops",
+            "status": "action",
+            "step": null,
+            "messagesWritten": 1,
+            "mode": "native",
+            "harness": "cc",
+            "issue": "directory-unconfirmed",
+            "sessionId": "imp-claude-ffa6ac7deb30c77092cc21d2",
+            "harnessLabel": null
+          },
+          {
+            "key": "claude:aa000000-0000-4000-8000-000000000003",
+            "source": "claude",
+            "title": "Fixture local",
+            "status": "ready",
+            "step": null,
+            "messagesWritten": 1,
+            "mode": "native",
+            "harness": "cc",
+            "issue": null,
+            "sessionId": "imp-claude-fd1934371b5d0f6f73f89ab3",
+            "harnessLabel": null
+          }
+        ]
+      },
+      "sessions": [
+        {
+          "title": "Fixture drops",
+          "hidden": null
+        },
+        {
+          "title": "Fixture local",
+          "hidden": null
+        }
+      ],
+      "messages": 6
+    },
+    "transportBeforeRelease": [
+      {
+        "kind": "http",
+        "path": "/home-1796908915833",
+        "method": "PROPFIND",
+        "t": 1796908919583,
+        "depth": "0"
+      },
+      {
+        "kind": "http",
+        "path": "/home-1796908915833/interrupted",
+        "method": "PROPFIND",
+        "t": 1796908919587,
+        "depth": "0"
+      },
+      {
+        "kind": "request",
+        "path": "/home-1796908915833/interrupted",
+        "method": "PROPFIND",
+        "t": 1796908919588
+      }
+    ],
+    "checkMs": 5006,
+    "transport": [
+      {
+        "kind": "http",
+        "path": "/home-1796908915833",
+        "method": "PROPFIND",
+        "t": 1796908919583,
+        "depth": "0"
+      },
+      {
+        "kind": "http",
+        "path": "/home-1796908915833/interrupted",
+        "method": "PROPFIND",
+        "t": 1796908919587,
+        "depth": "0"
+      },
+      {
+        "kind": "request",
+        "path": "/home-1796908915833/interrupted",
+        "method": "PROPFIND",
+        "t": 1796908919588
+      },
+      {
+        "kind": "reply",
+        "path": "/home-1796908915833/interrupted",
+        "method": "PROPFIND",
+        "t": 1796908924724,
+        "status": "207 Multi-Status",
+        "ms": 5136
+      }
+    ]
+  },
+  "events": [
+    {
+      "k": "electron-kill-begin",
+      "t": 1796908919139,
+      "pid": 47647
+    },
+    {
+      "k": "electron-kill-return",
+      "t": 1796908919151,
+      "pid": 47647
+    },
+    {
+      "k": "electron-kill-begin",
+      "t": 1796908919151,
+      "pid": 47648
+    },
+    {
+      "k": "electron-kill-return",
+      "t": 1796908919157,
+      "pid": 47648
+    },
+    {
+      "k": "electron-kill-begin",
+      "t": 1796908919319,
+      "pid": 47674
+    },
+    {
+      "k": "electron-kill-return",
+      "t": 1796908919328,
+      "pid": 47674
+    },
+    {
+      "k": "electron-kill-begin",
+      "t": 1796908919329,
+      "pid": 47673
+    },
+    {
+      "k": "electron-kill-return",
+      "t": 1796908919353,
+      "pid": 47673
+    },
+    {
+      "k": "scan",
+      "t": 1796908919354,
+      "force": false,
+      "ms": 2264,
+      "items": [
+        [
+          "Fixture offline-A",
+          "offline-A",
+          null
+        ],
+        [
+          "Fixture offline-B",
+          "offline-B",
+          null
+        ],
+        [
+          "Fixture drops",
+          "drops",
+          false
+        ],
+        [
+          "Fixture local",
+          "local",
+          false
+        ],
+        [
+          "Fixture gone",
+          "gone",
+          true
+        ]
+      ]
+    },
+    {
+      "k": "start",
+      "t": 1796908919568,
+      "keys": [
+        "claude:aa000000-0000-4000-8000-000000000002",
+        "claude:aa000000-0000-4000-8000-000000000003"
+      ]
+    },
+    {
+      "k": "scan",
+      "t": 1796908919613,
+      "force": false,
+      "ms": 0,
+      "items": [
+        [
+          "Fixture offline-A",
+          "offline-A",
+          null
+        ],
+        [
+          "Fixture offline-B",
+          "offline-B",
+          null
+        ],
+        [
+          "Fixture drops",
+          "drops",
+          false
+        ],
+        [
+          "Fixture local",
+          "local",
+          false
+        ],
+        [
+          "Fixture gone",
+          "gone",
+          true
+        ]
+      ]
+    },
+    {
+      "k": "finish",
+      "t": 1796908924594,
+      "status": "done",
+      "items": [
+        [
+          "Fixture drops",
+          "action",
+          "directory-unconfirmed",
+          "native",
+          1
+        ],
+        [
+          "Fixture local",
+          "ready",
+          null,
+          "native",
+          1
+        ]
+      ]
+    }
+  ],
+  "directoryRequests": [
+    {
+      "n": "offline-A",
+      "started": false,
+      "at": 1796908917540,
+      "mode": "no-response",
+      "closed": 1796908919152
+    },
+    {
+      "n": "offline-B",
+      "started": false,
+      "at": 1796908917627,
+      "mode": "no-response",
+      "closed": 1796908919157
+    }
+  ],
+  "pass": true
+}

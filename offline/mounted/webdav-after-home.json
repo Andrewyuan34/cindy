@@ -1,0 +1,371 @@
+{
+  "build": "after",
+  "entry": "home",
+  "platform": "macOS hidden Electron",
+  "source": "synthetic Claude Code JSONL; fs.stat at exact test paths gates on loopback HTTP; SQLite import tables from Drizzle 0177 with foreign keys",
+  "observations": {
+    "preview": "把其他工具里最近的任务接过来继续\n\n在这台电脑上发现了最近的外部任务，只读导入，不会改动原工具记录。\n\nFixture drops\nClaude Code · drops\n2 分钟\nFixture local\nClaude Code · local\n3 分钟\n去设置挑选\n导入这 2 个最近任务",
+    "initial": {
+      "k": "scan",
+      "t": 1796908237326,
+      "force": false,
+      "ms": 2212,
+      "items": [
+        [
+          "Fixture offline-A",
+          "offline-A",
+          null
+        ],
+        [
+          "Fixture offline-B",
+          "offline-B",
+          null
+        ],
+        [
+          "Fixture drops",
+          "drops",
+          false
+        ],
+        [
+          "Fixture local",
+          "local",
+          false
+        ],
+        [
+          "Fixture gone",
+          "gone",
+          true
+        ]
+      ]
+    },
+    "startedKeys": [
+      "drops",
+      "local"
+    ]
+  },
+  "eventsBeforeRelease": [
+    {
+      "k": "electron-kill-begin",
+      "t": 1796908237187,
+      "pid": 25052
+    },
+    {
+      "k": "electron-kill-return",
+      "t": 1796908237196,
+      "pid": 25052
+    },
+    {
+      "k": "electron-kill-begin",
+      "t": 1796908237198,
+      "pid": 25053
+    },
+    {
+      "k": "electron-kill-return",
+      "t": 1796908237205,
+      "pid": 25053
+    },
+    {
+      "k": "electron-kill-begin",
+      "t": 1796908237310,
+      "pid": 25070
+    },
+    {
+      "k": "electron-kill-return",
+      "t": 1796908237318,
+      "pid": 25070
+    },
+    {
+      "k": "electron-kill-begin",
+      "t": 1796908237319,
+      "pid": 25069
+    },
+    {
+      "k": "electron-kill-return",
+      "t": 1796908237326,
+      "pid": 25069
+    },
+    {
+      "k": "scan",
+      "t": 1796908237326,
+      "force": false,
+      "ms": 2212,
+      "items": [
+        [
+          "Fixture offline-A",
+          "offline-A",
+          null
+        ],
+        [
+          "Fixture offline-B",
+          "offline-B",
+          null
+        ],
+        [
+          "Fixture drops",
+          "drops",
+          false
+        ],
+        [
+          "Fixture local",
+          "local",
+          false
+        ],
+        [
+          "Fixture gone",
+          "gone",
+          true
+        ]
+      ]
+    },
+    {
+      "k": "start",
+      "t": 1796908237663,
+      "keys": [
+        "claude:aa000000-0000-4000-8000-000000000002",
+        "claude:aa000000-0000-4000-8000-000000000003"
+      ]
+    },
+    {
+      "k": "electron-kill-begin",
+      "t": 1796908237763,
+      "pid": 25072
+    },
+    {
+      "k": "electron-kill-return",
+      "t": 1796908237769,
+      "pid": 25072
+    },
+    {
+      "k": "scan",
+      "t": 1796908237787,
+      "force": false,
+      "ms": 0,
+      "items": [
+        [
+          "Fixture offline-A",
+          "offline-A",
+          null
+        ],
+        [
+          "Fixture offline-B",
+          "offline-B",
+          null
+        ],
+        [
+          "Fixture drops",
+          "drops",
+          false
+        ],
+        [
+          "Fixture local",
+          "local",
+          false
+        ],
+        [
+          "Fixture gone",
+          "gone",
+          true
+        ]
+      ]
+    },
+    {
+      "k": "cancel",
+      "t": 1796908238020,
+      "id": "0e3307cb-ec13-476d-a431-fb6d8f9fd9ea"
+    },
+    {
+      "k": "electron-kill-begin",
+      "t": 1796908238020,
+      "pid": 25071
+    }
+  ],
+  "transport": [
+    {
+      "kind": "http",
+      "path": "/home-1796908233744",
+      "method": "PROPFIND",
+      "t": 1796908237751,
+      "depth": "0"
+    },
+    {
+      "kind": "http",
+      "path": "/home-1796908233744/interrupted",
+      "method": "PROPFIND",
+      "t": 1796908237754,
+      "depth": "0"
+    },
+    {
+      "kind": "request",
+      "path": "/home-1796908233744/interrupted",
+      "method": "PROPFIND",
+      "t": 1796908237755
+    }
+  ],
+  "eventsAfterRelease": [
+    {
+      "k": "electron-kill-begin",
+      "t": 1796908237187,
+      "pid": 25052
+    },
+    {
+      "k": "electron-kill-return",
+      "t": 1796908237196,
+      "pid": 25052
+    },
+    {
+      "k": "electron-kill-begin",
+      "t": 1796908237198,
+      "pid": 25053
+    },
+    {
+      "k": "electron-kill-return",
+      "t": 1796908237205,
+      "pid": 25053
+    },
+    {
+      "k": "electron-kill-begin",
+      "t": 1796908237310,
+      "pid": 25070
+    },
+    {
+      "k": "electron-kill-return",
+      "t": 1796908237318,
+      "pid": 25070
+    },
+    {
+      "k": "electron-kill-begin",
+      "t": 1796908237319,
+      "pid": 25069
+    },
+    {
+      "k": "electron-kill-return",
+      "t": 1796908237326,
+      "pid": 25069
+    },
+    {
+      "k": "scan",
+      "t": 1796908237326,
+      "force": false,
+      "ms": 2212,
+      "items": [
+        [
+          "Fixture offline-A",
+          "offline-A",
+          null
+        ],
+        [
+          "Fixture offline-B",
+          "offline-B",
+          null
+        ],
+        [
+          "Fixture drops",
+          "drops",
+          false
+        ],
+        [
+          "Fixture local",
+          "local",
+          false
+        ],
+        [
+          "Fixture gone",
+          "gone",
+          true
+        ]
+      ]
+    },
+    {
+      "k": "start",
+      "t": 1796908237663,
+      "keys": [
+        "claude:aa000000-0000-4000-8000-000000000002",
+        "claude:aa000000-0000-4000-8000-000000000003"
+      ]
+    },
+    {
+      "k": "electron-kill-begin",
+      "t": 1796908237763,
+      "pid": 25072
+    },
+    {
+      "k": "electron-kill-return",
+      "t": 1796908237769,
+      "pid": 25072
+    },
+    {
+      "k": "scan",
+      "t": 1796908237787,
+      "force": false,
+      "ms": 0,
+      "items": [
+        [
+          "Fixture offline-A",
+          "offline-A",
+          null
+        ],
+        [
+          "Fixture offline-B",
+          "offline-B",
+          null
+        ],
+        [
+          "Fixture drops",
+          "drops",
+          false
+        ],
+        [
+          "Fixture local",
+          "local",
+          false
+        ],
+        [
+          "Fixture gone",
+          "gone",
+          true
+        ]
+      ]
+    },
+    {
+      "k": "cancel",
+      "t": 1796908238020,
+      "id": "0e3307cb-ec13-476d-a431-fb6d8f9fd9ea"
+    },
+    {
+      "k": "electron-kill-begin",
+      "t": 1796908238020,
+      "pid": 25071
+    },
+    {
+      "k": "electron-kill-return",
+      "t": 1796908246103,
+      "pid": 25071
+    },
+    {
+      "k": "finish",
+      "t": 1796908246107,
+      "status": "cancelled",
+      "items": [
+        [
+          "Fixture drops",
+          "cancelled",
+          null,
+          null,
+          0
+        ],
+        [
+          "Fixture local",
+          "ready",
+          null,
+          "native",
+          1
+        ]
+      ]
+    },
+    {
+      "k": "result-rendered",
+      "t": 1796908246111
+    }
+  ],
+  "error": "QA deadline"
+}

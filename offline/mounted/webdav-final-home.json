@@ -1,0 +1,550 @@
+{
+  "build": "final",
+  "entry": "home",
+  "platform": "macOS hidden Electron",
+  "source": "synthetic Claude Code JSONL; fs.stat at exact test paths gates on loopback HTTP; SQLite import tables from Drizzle 0177 with foreign keys; drops uses macOS mount_webdav without a stat shim, PROPFIND held until after the job has cancelled",
+  "observations": {
+    "preview": "把其他工具里最近的任务接过来继续\n\n在这台电脑上发现了最近的外部任务，只读导入，不会改动原工具记录。\n\nFixture drops\nClaude Code · drops\n2 分钟\nFixture local\nClaude Code · local\n3 分钟\n去设置挑选\n导入这 2 个最近任务",
+    "initial": {
+      "k": "scan",
+      "t": 1796908653979,
+      "force": false,
+      "ms": 2502,
+      "items": [
+        [
+          "Fixture offline-A",
+          "offline-A",
+          null
+        ],
+        [
+          "Fixture offline-B",
+          "offline-B",
+          null
+        ],
+        [
+          "Fixture drops",
+          "drops",
+          false
+        ],
+        [
+          "Fixture local",
+          "local",
+          false
+        ],
+        [
+          "Fixture gone",
+          "gone",
+          true
+        ]
+      ]
+    },
+    "startedKeys": [
+      "drops",
+      "local"
+    ],
+    "renderMs": 8,
+    "transportAtRender": [
+      {
+        "kind": "http",
+        "path": "/home-1796908648754",
+        "method": "PROPFIND",
+        "t": 1796908654421,
+        "depth": "0"
+      },
+      {
+        "kind": "http",
+        "path": "/home-1796908648754/interrupted",
+        "method": "PROPFIND",
+        "t": 1796908654424,
+        "depth": "0"
+      },
+      {
+        "kind": "request",
+        "path": "/home-1796908648754/interrupted",
+        "method": "PROPFIND",
+        "t": 1796908654425
+      }
+    ],
+    "afterStop": {
+      "job": {
+        "requestId": "d4e82d9a-b5f9-4ed3-bab6-610152eec08d",
+        "status": "cancelled",
+        "startedAt": 1796908654406,
+        "finishedAt": 1796908654634,
+        "items": [
+          {
+            "key": "claude:aa000000-0000-4000-8000-000000000002",
+            "source": "claude",
+            "title": "Fixture drops",
+            "status": "cancelled",
+            "step": null,
+            "messagesWritten": 0,
+            "mode": null,
+            "harness": "cc",
+            "issue": null,
+            "sessionId": null,
+            "harnessLabel": null
+          },
+          {
+            "key": "claude:aa000000-0000-4000-8000-000000000003",
+            "source": "claude",
+            "title": "Fixture local",
+            "status": "ready",
+            "step": null,
+            "messagesWritten": 1,
+            "mode": "native",
+            "harness": "cc",
+            "issue": null,
+            "sessionId": "imp-claude-fd1934371b5d0f6f73f89ab3",
+            "harnessLabel": null
+          }
+        ]
+      },
+      "sessions": [
+        {
+          "title": "Fixture local",
+          "hidden": null
+        }
+      ],
+      "messages": 3
+    },
+    "stopMs": 3,
+    "transportAtCancellation": [
+      {
+        "kind": "http",
+        "path": "/home-1796908648754",
+        "method": "PROPFIND",
+        "t": 1796908654421,
+        "depth": "0"
+      },
+      {
+        "kind": "http",
+        "path": "/home-1796908648754/interrupted",
+        "method": "PROPFIND",
+        "t": 1796908654424,
+        "depth": "0"
+      },
+      {
+        "kind": "request",
+        "path": "/home-1796908648754/interrupted",
+        "method": "PROPFIND",
+        "t": 1796908654425
+      }
+    ],
+    "reconnected": {
+      "entries": [
+        "readable.txt"
+      ],
+      "transport": [
+        {
+          "kind": "http",
+          "path": "/home-1796908648754",
+          "method": "PROPFIND",
+          "t": 1796908654421,
+          "depth": "0"
+        },
+        {
+          "kind": "http",
+          "path": "/home-1796908648754/interrupted",
+          "method": "PROPFIND",
+          "t": 1796908654424,
+          "depth": "0"
+        },
+        {
+          "kind": "request",
+          "path": "/home-1796908648754/interrupted",
+          "method": "PROPFIND",
+          "t": 1796908654425
+        },
+        {
+          "kind": "reply",
+          "path": "/home-1796908648754/interrupted",
+          "method": "PROPFIND",
+          "t": 1796908654751,
+          "status": "207 Multi-Status",
+          "ms": 327
+        },
+        {
+          "kind": "http",
+          "path": "/home-1796908648754/interrupted/",
+          "method": "PROPFIND",
+          "t": 1796908654793,
+          "depth": "1"
+        },
+        {
+          "kind": "request",
+          "path": "/home-1796908648754/interrupted/",
+          "method": "PROPFIND",
+          "t": 1796908654793
+        },
+        {
+          "kind": "reply",
+          "path": "/home-1796908648754/interrupted/",
+          "method": "PROPFIND",
+          "t": 1796908654794,
+          "status": "207 Multi-Status",
+          "ms": 1
+        }
+      ]
+    },
+    "groups": [
+      {
+        "label": "offline-A",
+        "checked": false
+      },
+      {
+        "label": "offline-B",
+        "checked": false
+      },
+      {
+        "label": "drops",
+        "checked": true
+      },
+      {
+        "label": "gone",
+        "checked": false
+      },
+      {
+        "label": "Atlas",
+        "checked": true
+      }
+    ],
+    "retry": {
+      "job": {
+        "requestId": "688cddda-6d97-4636-8916-fe4e8aa471bb",
+        "status": "done",
+        "startedAt": 1796908663226,
+        "finishedAt": 1796908663244,
+        "items": [
+          {
+            "key": "claude:aa000000-0000-4000-8000-000000000002",
+            "source": "claude",
+            "title": "Fixture drops",
+            "status": "ready",
+            "step": null,
+            "messagesWritten": 1,
+            "mode": "native",
+            "harness": "cc",
+            "issue": null,
+            "sessionId": "imp-claude-ffa6ac7deb30c77092cc21d2",
+            "harnessLabel": null
+          },
+          {
+            "key": "claude:aa000000-0000-4000-8000-000000000005",
+            "source": "claude",
+            "title": "Fixture slow",
+            "status": "ready",
+            "step": null,
+            "messagesWritten": 1,
+            "mode": "native",
+            "harness": "cc",
+            "issue": null,
+            "sessionId": "imp-claude-a7d3b1f42cd53910f22df3ff",
+            "harnessLabel": null
+          }
+        ]
+      },
+      "sessions": [
+        {
+          "title": "Fixture drops",
+          "hidden": null
+        },
+        {
+          "title": "Fixture local",
+          "hidden": null
+        },
+        {
+          "title": "Fixture slow",
+          "hidden": null
+        }
+      ],
+      "messages": 9
+    }
+  },
+  "events": [
+    {
+      "k": "electron-kill-begin",
+      "t": 1796908653536,
+      "pid": 36792
+    },
+    {
+      "k": "electron-kill-return",
+      "t": 1796908653543,
+      "pid": 36792
+    },
+    {
+      "k": "electron-kill-begin",
+      "t": 1796908653544,
+      "pid": 36793
+    },
+    {
+      "k": "electron-kill-return",
+      "t": 1796908653551,
+      "pid": 36793
+    },
+    {
+      "k": "electron-kill-begin",
+      "t": 1796908653915,
+      "pid": 36916
+    },
+    {
+      "k": "electron-kill-return",
+      "t": 1796908653921,
+      "pid": 36916
+    },
+    {
+      "k": "electron-kill-begin",
+      "t": 1796908653973,
+      "pid": 36913
+    },
+    {
+      "k": "electron-kill-return",
+      "t": 1796908653979,
+      "pid": 36913
+    },
+    {
+      "k": "scan",
+      "t": 1796908653979,
+      "force": false,
+      "ms": 2502,
+      "items": [
+        [
+          "Fixture offline-A",
+          "offline-A",
+          null
+        ],
+        [
+          "Fixture offline-B",
+          "offline-B",
+          null
+        ],
+        [
+          "Fixture drops",
+          "drops",
+          false
+        ],
+        [
+          "Fixture local",
+          "local",
+          false
+        ],
+        [
+          "Fixture gone",
+          "gone",
+          true
+        ]
+      ]
+    },
+    {
+      "k": "start",
+      "t": 1796908654404,
+      "keys": [
+        "claude:aa000000-0000-4000-8000-000000000002",
+        "claude:aa000000-0000-4000-8000-000000000003"
+      ]
+    },
+    {
+      "k": "scan",
+      "t": 1796908654448,
+      "force": false,
+      "ms": 0,
+      "items": [
+        [
+          "Fixture offline-A",
+          "offline-A",
+          null
+        ],
+        [
+          "Fixture offline-B",
+          "offline-B",
+          null
+        ],
+        [
+          "Fixture drops",
+          "drops",
+          false
+        ],
+        [
+          "Fixture local",
+          "local",
+          false
+        ],
+        [
+          "Fixture gone",
+          "gone",
+          true
+        ]
+      ]
+    },
+    {
+      "k": "cancel",
+      "t": 1796908654631,
+      "id": "d4e82d9a-b5f9-4ed3-bab6-610152eec08d"
+    },
+    {
+      "k": "finish",
+      "t": 1796908654634,
+      "status": "cancelled",
+      "items": [
+        [
+          "Fixture drops",
+          "cancelled",
+          null,
+          null,
+          0
+        ],
+        [
+          "Fixture local",
+          "ready",
+          null,
+          "native",
+          1
+        ]
+      ]
+    },
+    {
+      "k": "result-rendered",
+      "t": 1796908654639
+    },
+    {
+      "k": "electron-kill-begin",
+      "t": 1796908659845,
+      "pid": 36961
+    },
+    {
+      "k": "electron-kill-return",
+      "t": 1796908659851,
+      "pid": 36961
+    },
+    {
+      "k": "electron-kill-begin",
+      "t": 1796908659852,
+      "pid": 36962
+    },
+    {
+      "k": "electron-kill-return",
+      "t": 1796908659858,
+      "pid": 36962
+    },
+    {
+      "k": "electron-kill-begin",
+      "t": 1796908660001,
+      "pid": 37321
+    },
+    {
+      "k": "electron-kill-return",
+      "t": 1796908660028,
+      "pid": 37321
+    },
+    {
+      "k": "electron-kill-begin",
+      "t": 1796908663014,
+      "pid": 37322
+    },
+    {
+      "k": "electron-kill-return",
+      "t": 1796908663020,
+      "pid": 37322
+    },
+    {
+      "k": "scan",
+      "t": 1796908663020,
+      "force": true,
+      "ms": 8197,
+      "items": [
+        [
+          "Fixture offline-A",
+          "offline-A",
+          null
+        ],
+        [
+          "Fixture offline-B",
+          "offline-B",
+          null
+        ],
+        [
+          "Fixture drops",
+          "drops",
+          false
+        ],
+        [
+          "Fixture gone",
+          "gone",
+          true
+        ],
+        [
+          "Fixture slow",
+          "Atlas",
+          false
+        ]
+      ]
+    },
+    {
+      "k": "start",
+      "t": 1796908663225,
+      "keys": [
+        "claude:aa000000-0000-4000-8000-000000000002",
+        "claude:aa000000-0000-4000-8000-000000000005"
+      ]
+    },
+    {
+      "k": "finish",
+      "t": 1796908663244,
+      "status": "done",
+      "items": [
+        [
+          "Fixture drops",
+          "ready",
+          null,
+          "native",
+          1
+        ],
+        [
+          "Fixture slow",
+          "ready",
+          null,
+          "native",
+          1
+        ]
+      ]
+    }
+  ],
+  "directoryRequests": [
+    {
+      "n": "offline-B",
+      "started": false,
+      "at": 1796908651804,
+      "mode": "no-response",
+      "closed": 1796908653552
+    },
+    {
+      "n": "offline-A",
+      "started": false,
+      "at": 1796908651805,
+      "mode": "no-response",
+      "closed": 1796908653546
+    },
+    {
+      "n": "offline-A",
+      "started": true,
+      "at": 1796908655128,
+      "mode": "no-response",
+      "closed": 1796908659852
+    },
+    {
+      "n": "offline-B",
+      "started": true,
+      "at": 1796908655299,
+      "mode": "no-response",
+      "closed": 1796908659859
+    },
+    {
+      "n": "slow",
+      "started": true,
+      "at": 1796908659994,
+      "mode": "slow",
+      "responded": 1796908663005
+    }
+  ],
+  "pass": true
+}
