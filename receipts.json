@@ -1,0 +1,674 @@
+[
+  {
+    "case": "before-alpha-settings-initial",
+    "phase": "red-alpha-settings-1796904960915-initial",
+    "scanMs": 3704,
+    "force": false,
+    "scanStartedUnixMs": 1796904968374,
+    "directoryProbeResponse": {
+      "phase": "red-alpha-settings-1796904960915-initial",
+      "method": "PROPFIND",
+      "path": "/red-alpha-settings-1796904960915-initial/alpha",
+      "depth": "0",
+      "status": "207 Multi-Status",
+      "ms": 3005,
+      "time": 1796904972.071466
+    },
+    "directoryListResponse": {
+      "phase": "red-alpha-settings-1796904960915-initial",
+      "method": "PROPFIND",
+      "path": "/red-alpha-settings-1796904960915-initial/alpha/",
+      "depth": "1",
+      "status": "207 Multi-Status",
+      "ms": 3006,
+      "time": 1796904975.375406
+    },
+    "clientReadback": {
+      "phase": "red-alpha-settings-1796904960915-initial",
+      "slow": "alpha",
+      "afterUi": true,
+      "isDirectory": true,
+      "entries": [
+        ".git"
+      ],
+      "ms": 3019
+    },
+    "candidates": [
+      {
+        "task": "Fixture alpha",
+        "group": "alpha",
+        "missingDir": true
+      },
+      {
+        "task": "Fixture beta",
+        "group": "Birch",
+        "missingDir": false
+      },
+      {
+        "task": "Fixture gone",
+        "group": "gone",
+        "missingDir": true
+      }
+    ],
+    "screen": {
+      "state": [
+        {
+          "text": "alpha\n原文件夹已不存在 · ~/alpha\n1 个任务\n刚刚",
+          "selected": false
+        },
+        {
+          "text": "Birch\n~/Birch\n1 个任务\n1 分钟",
+          "selected": true
+        },
+        {
+          "text": "gone\n原文件夹已不存在 · ~/gone\n1 个任务\n2 分钟",
+          "selected": false
+        }
+      ],
+      "body": "任务导入\n\n把其他 AI 编程工具里的任务接到 Cindy 接着做。只读取原记录，不会改动它们。\n\n从 .cshare 文件导入…\n全部来源\n全部时间\n全选\n勾选最近 7 天（3）\n仅选目录仍在的\nalpha\n原文件夹已不存在 · ~/alpha\n1 个任务\n刚刚\nFixture alpha\n刚刚\nBirch\n~/Birch\n1 个任务\n1 分钟\ngone\n原文件夹已不存在 · ~/gone\n1 个任务\n2 分钟\n已选 1 个任务 · 1 MB\n导入 1 个任务"
+    },
+    "screenshot": "before-alpha-settings-initial.png"
+  },
+  {
+    "case": "before-alpha-settings-rescan",
+    "phase": "red-alpha-settings-1796904960915-rescan",
+    "scanMs": 3165,
+    "force": true,
+    "scanStartedUnixMs": 1796904979020,
+    "directoryProbeResponse": {
+      "phase": "red-alpha-settings-1796904960915-rescan",
+      "method": "PROPFIND",
+      "path": "/red-alpha-settings-1796904960915-rescan/alpha",
+      "depth": "0",
+      "status": "207 Multi-Status",
+      "ms": 3001,
+      "time": 1796904982.184142
+    },
+    "directoryListResponse": {
+      "phase": "red-alpha-settings-1796904960915-rescan",
+      "method": "PROPFIND",
+      "path": "/red-alpha-settings-1796904960915-rescan/alpha/",
+      "depth": "1",
+      "status": "207 Multi-Status",
+      "ms": 3005,
+      "time": 1796904985.368246
+    },
+    "clientReadback": {
+      "phase": "red-alpha-settings-1796904960915-rescan",
+      "slow": "alpha",
+      "afterUi": true,
+      "isDirectory": true,
+      "entries": [
+        ".git"
+      ],
+      "ms": 3008
+    },
+    "candidates": [
+      {
+        "task": "Fixture alpha",
+        "group": "alpha",
+        "missingDir": true
+      },
+      {
+        "task": "Fixture beta",
+        "group": "Birch",
+        "missingDir": false
+      },
+      {
+        "task": "Fixture gone",
+        "group": "gone",
+        "missingDir": true
+      }
+    ],
+    "screen": {
+      "state": [
+        {
+          "text": "alpha\n原文件夹已不存在 · ~/alpha\n1 个任务\n刚刚",
+          "selected": false
+        },
+        {
+          "text": "Birch\n~/Birch\n1 个任务\n1 分钟",
+          "selected": true
+        },
+        {
+          "text": "gone\n原文件夹已不存在 · ~/gone\n1 个任务\n2 分钟",
+          "selected": false
+        }
+      ],
+      "body": "任务导入\n\n把其他 AI 编程工具里的任务接到 Cindy 接着做。只读取原记录，不会改动它们。\n\n从 .cshare 文件导入…\n全部来源\n全部时间\n全选\n勾选最近 7 天（3）\n仅选目录仍在的\nalpha\n原文件夹已不存在 · ~/alpha\n1 个任务\n刚刚\nFixture alpha\n刚刚\nBirch\n~/Birch\n1 个任务\n1 分钟\ngone\n原文件夹已不存在 · ~/gone\n1 个任务\n2 分钟\n已选 1 个任务 · 1 MB\n导入 1 个任务"
+    },
+    "screenshot": "before-alpha-settings-rescan.png"
+  },
+  {
+    "case": "before-alpha-home-initial",
+    "phase": "red-alpha-home-1796905029549-initial",
+    "scanMs": 3301,
+    "force": false,
+    "scanStartedUnixMs": 1796905030767,
+    "directoryProbeResponse": {
+      "phase": "red-alpha-home-1796905029549-initial",
+      "method": "PROPFIND",
+      "path": "/red-alpha-home-1796905029549-initial/alpha",
+      "depth": "0",
+      "status": "207 Multi-Status",
+      "ms": 3006,
+      "time": 1796905034.0635982
+    },
+    "directoryListResponse": {
+      "phase": "red-alpha-home-1796905029549-initial",
+      "method": "PROPFIND",
+      "path": "/red-alpha-home-1796905029549-initial/alpha/",
+      "depth": "1",
+      "status": "207 Multi-Status",
+      "ms": 3002,
+      "time": 1796905037.676642
+    },
+    "clientReadback": {
+      "phase": "red-alpha-home-1796905029549-initial",
+      "slow": "alpha",
+      "afterUi": true,
+      "isDirectory": true,
+      "entries": [
+        ".git"
+      ],
+      "ms": 3008
+    },
+    "candidates": [
+      {
+        "task": "Fixture alpha",
+        "group": "alpha",
+        "missingDir": true
+      },
+      {
+        "task": "Fixture beta",
+        "group": "Birch",
+        "missingDir": false
+      },
+      {
+        "task": "Fixture gone",
+        "group": "gone",
+        "missingDir": true
+      }
+    ],
+    "screen": {
+      "body": "把其他工具里最近的任务接过来继续\n\n在这台电脑上发现了最近的外部任务，只读导入，不会改动原工具记录。\n\nFixture beta\nClaude Code · Birch\n1 分钟\n去设置挑选\n导入这 1 个最近任务"
+    },
+    "screenshot": "before-alpha-home-initial.png"
+  },
+  {
+    "case": "after-alpha-settings-initial",
+    "phase": "verified-alpha-settings-1796905094217-initial",
+    "scanMs": 3353,
+    "force": false,
+    "scanStartedUnixMs": 1796905095715,
+    "directoryProbeResponse": {
+      "phase": "verified-alpha-settings-1796905094217-initial",
+      "method": "PROPFIND",
+      "path": "/verified-alpha-settings-1796905094217-initial/alpha",
+      "depth": "0",
+      "status": "207 Multi-Status",
+      "ms": 3003,
+      "time": 1796905099.066541
+    },
+    "directoryListResponse": {
+      "phase": "verified-alpha-settings-1796905094217-initial",
+      "method": "PROPFIND",
+      "path": "/verified-alpha-settings-1796905094217-initial/alpha/",
+      "depth": "1",
+      "status": "207 Multi-Status",
+      "ms": 3008,
+      "time": 1796905102.8295271
+    },
+    "clientReadback": {
+      "phase": "verified-alpha-settings-1796905094217-initial",
+      "slow": "alpha",
+      "afterUi": true,
+      "isDirectory": true,
+      "entries": [
+        ".git"
+      ],
+      "ms": 3029
+    },
+    "candidates": [
+      {
+        "task": "Fixture alpha",
+        "group": "alpha",
+        "missingDir": null
+      },
+      {
+        "task": "Fixture beta",
+        "group": "Birch",
+        "missingDir": false
+      },
+      {
+        "task": "Fixture gone",
+        "group": "gone",
+        "missingDir": true
+      }
+    ],
+    "screen": {
+      "state": [
+        {
+          "text": "alpha\n目录状态尚未确认 · ~/alpha\n1 个任务\n刚刚",
+          "selected": false
+        },
+        {
+          "text": "Birch\n~/Birch\n1 个任务\n1 分钟",
+          "selected": true
+        },
+        {
+          "text": "gone\n原文件夹已不存在 · ~/gone\n1 个任务\n2 分钟",
+          "selected": false
+        }
+      ],
+      "body": "任务导入\n\n把其他 AI 编程工具里的任务接到 Cindy 接着做。只读取原记录，不会改动它们。\n\n从 .cshare 文件导入…\n全部来源\n全部时间\n全选\n勾选最近 7 天（3）\n仅选目录仍在的\nalpha\n目录状态尚未确认 · ~/alpha\n1 个任务\n刚刚\nFixture alpha\n刚刚\nBirch\n~/Birch\n1 个任务\n1 分钟\ngone\n原文件夹已不存在 · ~/gone\n1 个任务\n2 分钟\n已选 1 个任务 · 1 MB\n导入 1 个任务"
+    },
+    "screenshot": "after-alpha-settings-initial.png"
+  },
+  {
+    "case": "after-alpha-settings-rescan",
+    "phase": "verified-alpha-settings-1796905094217-rescan",
+    "scanMs": 3219,
+    "force": true,
+    "scanStartedUnixMs": 1796905106524,
+    "directoryProbeResponse": {
+      "phase": "verified-alpha-settings-1796905094217-rescan",
+      "method": "PROPFIND",
+      "path": "/verified-alpha-settings-1796905094217-rescan/alpha",
+      "depth": "0",
+      "status": "207 Multi-Status",
+      "ms": 3005,
+      "time": 1796905109.715468
+    },
+    "directoryListResponse": {
+      "phase": "verified-alpha-settings-1796905094217-rescan",
+      "method": "PROPFIND",
+      "path": "/verified-alpha-settings-1796905094217-rescan/alpha/",
+      "depth": "1",
+      "status": "207 Multi-Status",
+      "ms": 3004,
+      "time": 1796905112.8739252
+    },
+    "clientReadback": {
+      "phase": "verified-alpha-settings-1796905094217-rescan",
+      "slow": "alpha",
+      "afterUi": true,
+      "isDirectory": true,
+      "entries": [
+        ".git"
+      ],
+      "ms": 3009
+    },
+    "candidates": [
+      {
+        "task": "Fixture alpha",
+        "group": "Atlas",
+        "missingDir": false
+      },
+      {
+        "task": "Fixture beta",
+        "group": "Birch",
+        "missingDir": false
+      },
+      {
+        "task": "Fixture gone",
+        "group": "gone",
+        "missingDir": true
+      }
+    ],
+    "screen": {
+      "state": [
+        {
+          "text": "Atlas\n~/Atlas\n1 个任务\n刚刚",
+          "selected": true
+        },
+        {
+          "text": "Birch\n~/Birch\n1 个任务\n1 分钟",
+          "selected": true
+        },
+        {
+          "text": "gone\n原文件夹已不存在 · ~/gone\n1 个任务\n2 分钟",
+          "selected": false
+        }
+      ],
+      "body": "任务导入\n\n把其他 AI 编程工具里的任务接到 Cindy 接着做。只读取原记录，不会改动它们。\n\n从 .cshare 文件导入…\n全部来源\n全部时间\n全选\n勾选最近 7 天（3）\n仅选目录仍在的\nAtlas\n~/Atlas\n1 个任务\n刚刚\nFixture alpha\n刚刚\nBirch\n~/Birch\n1 个任务\n1 分钟\ngone\n原文件夹已不存在 · ~/gone\n1 个任务\n2 分钟\n已选 2 个任务 · 1 MB\n导入 2 个任务"
+    },
+    "screenshot": "after-alpha-settings-rescan.png"
+  },
+  {
+    "case": "after-alpha-settings-repeat",
+    "phase": "verified-alpha-settings-1796905094217-repeat",
+    "scanMs": 3199,
+    "force": true,
+    "scanStartedUnixMs": 1796905116210,
+    "directoryProbeResponse": {
+      "phase": "verified-alpha-settings-1796905094217-repeat",
+      "method": "PROPFIND",
+      "path": "/verified-alpha-settings-1796905094217-repeat/alpha",
+      "depth": "0",
+      "status": "207 Multi-Status",
+      "ms": 3001,
+      "time": 1796905119.3917649
+    },
+    "directoryListResponse": {
+      "phase": "verified-alpha-settings-1796905094217-repeat",
+      "method": "PROPFIND",
+      "path": "/verified-alpha-settings-1796905094217-repeat/alpha/",
+      "depth": "1",
+      "status": "207 Multi-Status",
+      "ms": 3014,
+      "time": 1796905122.6164858
+    },
+    "clientReadback": {
+      "phase": "verified-alpha-settings-1796905094217-repeat",
+      "slow": "alpha",
+      "afterUi": true,
+      "isDirectory": true,
+      "entries": [
+        ".git"
+      ],
+      "ms": 3036
+    },
+    "candidates": [
+      {
+        "task": "Fixture alpha",
+        "group": "Atlas",
+        "missingDir": false
+      },
+      {
+        "task": "Fixture beta",
+        "group": "Birch",
+        "missingDir": false
+      },
+      {
+        "task": "Fixture gone",
+        "group": "gone",
+        "missingDir": true
+      }
+    ],
+    "screen": {
+      "state": [
+        {
+          "text": "Atlas\n~/Atlas\n1 个任务\n刚刚",
+          "selected": true
+        },
+        {
+          "text": "Birch\n~/Birch\n1 个任务\n1 分钟",
+          "selected": true
+        },
+        {
+          "text": "gone\n原文件夹已不存在 · ~/gone\n1 个任务\n2 分钟",
+          "selected": false
+        }
+      ],
+      "body": "任务导入\n\n把其他 AI 编程工具里的任务接到 Cindy 接着做。只读取原记录，不会改动它们。\n\n从 .cshare 文件导入…\n全部来源\n全部时间\n全选\n勾选最近 7 天（3）\n仅选目录仍在的\nAtlas\n~/Atlas\n1 个任务\n刚刚\nFixture alpha\n刚刚\nBirch\n~/Birch\n1 个任务\n1 分钟\ngone\n原文件夹已不存在 · ~/gone\n1 个任务\n2 分钟\n已选 2 个任务 · 1 MB\n导入 2 个任务"
+    },
+    "screenshot": "after-alpha-settings-repeat.png"
+  },
+  {
+    "case": "after-beta-settings-initial",
+    "phase": "verified-beta-settings-1796905128047-initial",
+    "scanMs": 3411,
+    "force": false,
+    "scanStartedUnixMs": 1796905129896,
+    "directoryProbeResponse": {
+      "phase": "verified-beta-settings-1796905128047-initial",
+      "method": "PROPFIND",
+      "path": "/verified-beta-settings-1796905128047-initial/beta",
+      "depth": "0",
+      "status": "207 Multi-Status",
+      "ms": 3001,
+      "time": 1796905133.306505
+    },
+    "directoryListResponse": {
+      "phase": "verified-beta-settings-1796905128047-initial",
+      "method": "PROPFIND",
+      "path": "/verified-beta-settings-1796905128047-initial/beta/",
+      "depth": "1",
+      "status": "207 Multi-Status",
+      "ms": 3006,
+      "time": 1796905136.481194
+    },
+    "clientReadback": {
+      "phase": "verified-beta-settings-1796905128047-initial",
+      "slow": "beta",
+      "afterUi": true,
+      "isDirectory": true,
+      "entries": [
+        ".git"
+      ],
+      "ms": 3011
+    },
+    "candidates": [
+      {
+        "task": "Fixture alpha",
+        "group": "Atlas",
+        "missingDir": false
+      },
+      {
+        "task": "Fixture beta",
+        "group": "beta",
+        "missingDir": null
+      },
+      {
+        "task": "Fixture gone",
+        "group": "gone",
+        "missingDir": true
+      }
+    ],
+    "screen": {
+      "state": [
+        {
+          "text": "Atlas\n~/Atlas\n1 个任务\n刚刚",
+          "selected": true
+        },
+        {
+          "text": "beta\n目录状态尚未确认 · ~/beta\n1 个任务\n1 分钟",
+          "selected": false
+        },
+        {
+          "text": "gone\n原文件夹已不存在 · ~/gone\n1 个任务\n2 分钟",
+          "selected": false
+        }
+      ],
+      "body": "任务导入\n\n把其他 AI 编程工具里的任务接到 Cindy 接着做。只读取原记录，不会改动它们。\n\n从 .cshare 文件导入…\n全部来源\n全部时间\n全选\n勾选最近 7 天（3）\n仅选目录仍在的\nAtlas\n~/Atlas\n1 个任务\n刚刚\nFixture alpha\n刚刚\nbeta\n目录状态尚未确认 · ~/beta\n1 个任务\n1 分钟\ngone\n原文件夹已不存在 · ~/gone\n1 个任务\n2 分钟\n已选 1 个任务 · 1 MB\n导入 1 个任务"
+    },
+    "screenshot": "after-beta-settings-initial.png"
+  },
+  {
+    "case": "after-beta-settings-rescan",
+    "phase": "verified-beta-settings-1796905128047-rescan",
+    "scanMs": 3387,
+    "force": true,
+    "scanStartedUnixMs": 1796905140123,
+    "directoryProbeResponse": {
+      "phase": "verified-beta-settings-1796905128047-rescan",
+      "method": "PROPFIND",
+      "path": "/verified-beta-settings-1796905128047-rescan/beta",
+      "depth": "0",
+      "status": "207 Multi-Status",
+      "ms": 3006,
+      "time": 1796905143.482128
+    },
+    "directoryListResponse": {
+      "phase": "verified-beta-settings-1796905128047-rescan",
+      "method": "PROPFIND",
+      "path": "/verified-beta-settings-1796905128047-rescan/beta/",
+      "depth": "1",
+      "status": "207 Multi-Status",
+      "ms": 3004,
+      "time": 1796905146.65044
+    },
+    "clientReadback": {
+      "phase": "verified-beta-settings-1796905128047-rescan",
+      "slow": "beta",
+      "afterUi": true,
+      "isDirectory": true,
+      "entries": [
+        ".git"
+      ],
+      "ms": 3008
+    },
+    "candidates": [
+      {
+        "task": "Fixture alpha",
+        "group": "Atlas",
+        "missingDir": false
+      },
+      {
+        "task": "Fixture beta",
+        "group": "Birch",
+        "missingDir": false
+      },
+      {
+        "task": "Fixture gone",
+        "group": "gone",
+        "missingDir": true
+      }
+    ],
+    "screen": {
+      "state": [
+        {
+          "text": "Atlas\n~/Atlas\n1 个任务\n刚刚",
+          "selected": true
+        },
+        {
+          "text": "Birch\n~/Birch\n1 个任务\n1 分钟",
+          "selected": true
+        },
+        {
+          "text": "gone\n原文件夹已不存在 · ~/gone\n1 个任务\n2 分钟",
+          "selected": false
+        }
+      ],
+      "body": "任务导入\n\n把其他 AI 编程工具里的任务接到 Cindy 接着做。只读取原记录，不会改动它们。\n\n从 .cshare 文件导入…\n全部来源\n全部时间\n全选\n勾选最近 7 天（3）\n仅选目录仍在的\nAtlas\n~/Atlas\n1 个任务\n刚刚\nFixture alpha\n刚刚\nBirch\n~/Birch\n1 个任务\n1 分钟\ngone\n原文件夹已不存在 · ~/gone\n1 个任务\n2 分钟\n已选 2 个任务 · 1 MB\n导入 2 个任务"
+    },
+    "screenshot": "after-beta-settings-rescan.png"
+  },
+  {
+    "case": "after-beta-settings-repeat",
+    "phase": "verified-beta-settings-1796905128047-repeat",
+    "scanMs": 3435,
+    "force": true,
+    "scanStartedUnixMs": 1796905149994,
+    "directoryProbeResponse": {
+      "phase": "verified-beta-settings-1796905128047-repeat",
+      "method": "PROPFIND",
+      "path": "/verified-beta-settings-1796905128047-repeat/beta",
+      "depth": "0",
+      "status": "207 Multi-Status",
+      "ms": 3002,
+      "time": 1796905153.409869
+    },
+    "directoryListResponse": {
+      "phase": "verified-beta-settings-1796905128047-repeat",
+      "method": "PROPFIND",
+      "path": "/verified-beta-settings-1796905128047-repeat/beta/",
+      "depth": "1",
+      "status": "207 Multi-Status",
+      "ms": 3005,
+      "time": 1796905156.640755
+    },
+    "clientReadback": {
+      "phase": "verified-beta-settings-1796905128047-repeat",
+      "slow": "beta",
+      "afterUi": true,
+      "isDirectory": true,
+      "entries": [
+        ".git"
+      ],
+      "ms": 3008
+    },
+    "candidates": [
+      {
+        "task": "Fixture alpha",
+        "group": "Atlas",
+        "missingDir": false
+      },
+      {
+        "task": "Fixture beta",
+        "group": "Birch",
+        "missingDir": false
+      },
+      {
+        "task": "Fixture gone",
+        "group": "gone",
+        "missingDir": true
+      }
+    ],
+    "screen": {
+      "state": [
+        {
+          "text": "Atlas\n~/Atlas\n1 个任务\n刚刚",
+          "selected": true
+        },
+        {
+          "text": "Birch\n~/Birch\n1 个任务\n1 分钟",
+          "selected": true
+        },
+        {
+          "text": "gone\n原文件夹已不存在 · ~/gone\n1 个任务\n2 分钟",
+          "selected": false
+        }
+      ],
+      "body": "任务导入\n\n把其他 AI 编程工具里的任务接到 Cindy 接着做。只读取原记录，不会改动它们。\n\n从 .cshare 文件导入…\n全部来源\n全部时间\n全选\n勾选最近 7 天（3）\n仅选目录仍在的\nAtlas\n~/Atlas\n1 个任务\n刚刚\nFixture alpha\n刚刚\nBirch\n~/Birch\n1 个任务\n1 分钟\ngone\n原文件夹已不存在 · ~/gone\n1 个任务\n2 分钟\n已选 2 个任务 · 1 MB\n导入 2 个任务"
+    },
+    "screenshot": "after-beta-settings-repeat.png"
+  },
+  {
+    "case": "after-alpha-home-initial",
+    "phase": "verified-alpha-home-1796905170884-initial",
+    "scanMs": 3419,
+    "force": false,
+    "scanStartedUnixMs": 1796905172542,
+    "directoryProbeResponse": {
+      "phase": "verified-alpha-home-1796905170884-initial",
+      "method": "PROPFIND",
+      "path": "/verified-alpha-home-1796905170884-initial/alpha",
+      "depth": "0",
+      "status": "207 Multi-Status",
+      "ms": 3005,
+      "time": 1796905175.9502752
+    },
+    "directoryListResponse": {
+      "phase": "verified-alpha-home-1796905170884-initial",
+      "method": "PROPFIND",
+      "path": "/verified-alpha-home-1796905170884-initial/alpha/",
+      "depth": "1",
+      "status": "207 Multi-Status",
+      "ms": 3006,
+      "time": 1796905179.5728168
+    },
+    "clientReadback": {
+      "phase": "verified-alpha-home-1796905170884-initial",
+      "slow": "alpha",
+      "afterUi": true,
+      "isDirectory": true,
+      "entries": [
+        ".git"
+      ],
+      "ms": 3015
+    },
+    "candidates": [
+      {
+        "task": "Fixture alpha",
+        "group": "alpha",
+        "missingDir": null
+      },
+      {
+        "task": "Fixture beta",
+        "group": "Birch",
+        "missingDir": false
+      },
+      {
+        "task": "Fixture gone",
+        "group": "gone",
+        "missingDir": true
+      }
+    ],
+    "screen": {
+      "body": "把其他工具里最近的任务接过来继续\n\n在这台电脑上发现了最近的外部任务，只读导入，不会改动原工具记录。\n\nFixture alpha\nClaude Code · alpha\n刚刚\nFixture beta\nClaude Code · Birch\n1 分钟\n去设置挑选\n导入这 2 个最近任务"
+    },
+    "screenshot": "after-alpha-home-initial.png"
+  }
+]
