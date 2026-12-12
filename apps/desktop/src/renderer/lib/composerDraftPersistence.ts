@@ -323,15 +323,28 @@ export function writePersistedRemoteComposerDraft(
   ownerScopedKey: string,
   snapshot: PersistedRemoteComposerDraftSnapshot,
   preserveExistingOnFailure = false,
+  confirmation?: { revision: number; localUpdatedAt: number },
 ): boolean {
   const store = storage();
   if (!store) return false;
   const key = remoteStorageKeyFor(ownerScopedKey);
   const clearsText = snapshot.dirtyText && snapshot.text === null;
   let previousRaw: string | null = null;
+  let previous: PersistedRemoteComposerDraftSnapshot | null = null;
   let nextValue: string | undefined;
   try {
-    if (clearsText) previousRaw = store.getItem(key);
+    if (clearsText || confirmation) {
+      previousRaw = store.getItem(key);
+      const current = previousRaw ? parseStoredRemoteSnapshot(previousRaw) : null;
+      if (current?.deviceId === snapshot.deviceId && current.sessionKey === snapshot.sessionKey) {
+        if (confirmation && (current.revision > confirmation.revision ||
+            (current.dirtyText && current.updatedAt > confirmation.localUpdatedAt) ||
+            (current.pendingClear && current.pendingClear.clearedAt > confirmation.localUpdatedAt))) {
+          return false;
+        }
+        previous = current;
+      }
+    }
     const value = JSON.stringify(snapshot);
     if (value.length * 2 <= COMPOSER_DRAFT_MAX_BYTES) {
       nextValue = value;
@@ -341,13 +354,11 @@ export function writePersistedRemoteComposerDraft(
   } catch {
   }
   try {
-    if (!clearsText) {
+    if (!clearsText && !confirmation) {
       if (!preserveExistingOnFailure) store.removeItem(key);
       return false;
     }
-    const previous = previousRaw && parseStoredRemoteSnapshot(previousRaw);
-    if (previous && previous.text && previous.deviceId === snapshot.deviceId &&
-        previous.sessionKey === snapshot.sessionKey &&
+    if (previous && ((clearsText && previous.text) || (confirmation && previous.dirtyText)) &&
         store.getItem(key) === previousRaw) {
       store.removeItem(key);
       if (nextValue !== undefined && store.getItem(key) === null) {

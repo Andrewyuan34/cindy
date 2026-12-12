@@ -1873,14 +1873,31 @@ describe('composerDraftSyncBridge', () => {
     },
   );
 
-  it.each(['applied', 'already saved', 'push'] as const)(
-    'does not replay a legacy draft after Host confirmation by %s while local storage writes fail',
-    async (confirmation) => {
+  it.each([
+    ['applied', false],
+    ['already saved', false],
+    ['push', false],
+    ['applied', true],
+    ['already saved', true],
+    ['push', true],
+  ] as const)(
+    'does not replay superseded text after Host confirmation by %s (concurrent snapshot: %s)',
+    async (confirmation, hasConcurrentSnapshot) => {
       const sessionKey = 'remote-sess-legacy-host-confirmed';
+      const key = `${ownerPrefix}${sessionKey}`;
       const original = plainTextToComposerDocument('legacy text');
       const replacement = plainTextToComposerDocument('newer text');
-      expect(writePersistedComposerDraft(`${ownerPrefix}${sessionKey}`, original)).toBe(true);
-      const quota = vi.spyOn(Storage.prototype, 'setItem').mockImplementation(() => {
+      const updatedAt = Date.now() - 100;
+      expect(writePersistedComposerDraft(key, original, updatedAt)).toBe(true);
+      const setItem = Storage.prototype.setItem;
+      let injectSnapshot = hasConcurrentSnapshot;
+      const quota = vi.spyOn(Storage.prototype, 'setItem').mockImplementation(function (this: Storage, storageKey) {
+        if (injectSnapshot) {
+          injectSnapshot = false;
+          setItem.call(this, storageKey, JSON.stringify({
+            v: 1, deviceId: 'mac-mini', sessionKey, text: original, updatedAt, revision: 0, dirtyText: true,
+          }));
+        }
         throw new DOMException('localStorage quota exceeded', 'QuotaExceededError');
       });
       const bridge = createBridge();
@@ -1935,6 +1952,40 @@ describe('composerDraftSyncBridge', () => {
       }
     },
   );
+
+  it('keeps a newer unsynced snapshot saved by another window while a Host edit is in flight', async () => {
+    const sessionKey = 'remote-sess-legacy-confirm-race';
+    const key = `${ownerPrefix}${sessionKey}`;
+    const original = plainTextToComposerDocument('legacy text');
+    const confirmed = plainTextToComposerDocument('confirmed text');
+    const newer = plainTextToComposerDocument('newer offline edit');
+    expect(writePersistedComposerDraft(key, original, Date.now() - 100)).toBe(true);
+    const setItem = Storage.prototype.setItem;
+    const quota = vi.spyOn(Storage.prototype, 'setItem').mockImplementation(() => {
+      throw new DOMException('localStorage quota exceeded', 'QuotaExceededError');
+    });
+    const bridge = createBridge();
+    try {
+      await bridge.hydrateOwner(ownerId, ownerPrefix);
+      remoteInvoke.mockImplementationOnce(async () => {
+        setItem.call(localStorage, `cindy.remoteComposerDraft.v1:${key}`, JSON.stringify({
+          v: 1, deviceId: 'mac-mini', sessionKey, text: newer, updatedAt: Date.now() + 100, revision: 0, dirtyText: true,
+        }));
+        return { applied: true, revision: 1, draft: {
+          sessionKey, text: 'confirmed text', richDoc: confirmed, richDocText: 'confirmed text',
+          attachments: [], revision: 1, updatedAt: Date.now(),
+        } };
+      });
+      await bridge.pushText(sessionKey, confirmed);
+      bridge.resetForTest();
+      activeText.clear();
+      await createBridge().hydrateOwner(ownerId, ownerPrefix);
+      expect(activeText.get(sessionKey)).toEqual(newer);
+      expect(readPersistedComposerDrafts(ownerPrefix)).toEqual([]);
+    } finally {
+      quota.mockRestore();
+    }
+  });
 
   it('leaves a concurrently saved remote snapshot in place when migrating its legacy draft fails', async () => {
     const sessionKey = 'remote-sess-legacy-concurrent';
