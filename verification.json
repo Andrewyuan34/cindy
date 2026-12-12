@@ -1,0 +1,33 @@
+{
+  "baseline": "8e70330663",
+  "platform": "macOS arm64, isolated Desktop, bundled Codex 0.177.1",
+  "syntheticImport": {
+    "count": 1,
+    "source": "vscode",
+    "nativeIdMatched": true
+  },
+  "nativeRejection": "LAZY_CREATE_FAILED: Failed to resume Codex thread: Error: codex app-server thread/resume error -32600: This chat uses model provider “custom”, which is no longer configured. Restore this provider’s configuration to continue.",
+  "before": {
+    "banner": "排队中",
+    "queueHeadCount": 1,
+    "persistedOriginal": 0,
+    "originalModelRequests": 0
+  },
+  "after": {
+    "banner": "本次消息未发送。",
+    "queueHeadCount": 1,
+    "sameHeadClientId": true,
+    "persistedOriginal": 0,
+    "originalModelRequests": 0
+  },
+  "control": {
+    "clicks": 1,
+    "queueHeadCount": 0,
+    "persistedOriginal": 1,
+    "sameClientId": true,
+    "originalModelRequests": 1,
+    "nativeThreadChangedByExistingFork": true
+  },
+  "targetedTestsPassed": 1763,
+  "windowsDesktopTested": false
+}
