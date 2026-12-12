@@ -105,6 +105,35 @@ vi.mock('@/lib/toast', () => ({
 }));
 
 describe('ErrorBanner OpenAI connection recovery', () => {
+  it.each(['live', 'tail'] as const)('opens model selection without retrying an unavailable ACP model on %s', surface => {
+    const select = vi.fn();
+    const retry = vi.fn();
+    const error = 'LAZY_CREATE_FAILED: The agent does not offer model "fixture-a"';
+    render(surface === 'live'
+      ? <ErrorBanner agentKind="acp" error={error} retryText="original queued input"
+          onRetry={retry} onReselectFailedModel={select} />
+      : <ErrorTailErrorBanner agentKind="acp" errorText={error} onContinue={retry}
+          onDismiss={vi.fn()} onReselectFailedModel={select} />);
+    fireEvent.click(screen.getByRole('button', { name: 'chat.forkRecovery.selectModel' }));
+    expect(select).toHaveBeenCalledOnce();
+    expect(retry).not.toHaveBeenCalled();
+    fireEvent.click(screen.getByRole('button', { name: 'chat.errorBanner.retry' }));
+    expect(retry).toHaveBeenCalledOnce();
+    if (surface === 'live') expect(retry).toHaveBeenCalledWith('original queued input');
+  });
+
+  it.each([
+    ['pi', 'LAZY_CREATE_FAILED: The agent does not offer model "fixture-a"'],
+    ['acp', 'LAZY_CREATE_FAILED: The agent does not offer model "fixture-a" after dispatch'],
+    ['acp', 'SEND_FAILED: The agent does not offer model "fixture-a"'],
+    ['acp', 'LAZY_CREATE_FAILED: The agent does not offer model ""'],
+    ['acp', 'LAZY_CREATE_FAILED: unrelated error'],
+  ] as const)('does not offer model selection for unrelated %s errors', (agentKind, error) => {
+    render(<ErrorBanner agentKind={agentKind} error={error} retryText="original queued input"
+      onRetry={vi.fn()} onReselectFailedModel={vi.fn()} />);
+    expect(screen.queryByRole('button', { name: 'chat.forkRecovery.selectModel' })).toBeNull();
+  });
+
   it('offers model selection for an empty companion chain without leaking the refusal code', () => {
     const select = vi.fn();
     const retry = vi.fn();
