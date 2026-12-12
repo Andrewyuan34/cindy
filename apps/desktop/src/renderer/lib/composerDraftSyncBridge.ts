@@ -33,6 +33,8 @@ import {
   removePersistedRemoteComposerDraft,
   writePersistedLocalComposerDraftReplay,
   writePersistedRemoteComposerDraft,
+  type PersistedComposerDraft,
+  type PersistedRemoteComposerDraftSnapshot,
 } from '@/lib/composerDraftPersistence';
 import {
   composerDocumentToPlainText,
@@ -1084,13 +1086,22 @@ export function createComposerDraftSyncBridge(adapter: DraftSyncAdapter) {
     const generation = ownerGeneration;
     const localOwner = captureLocalDraftOwner(ownerId);
 
-    const persistedRemoteEdits = new Map<string, string>();
+    const legacy = new Map(readPersistedComposerDrafts(prefix).map(item => [item.sessionId, item]));
+    const persistedRemoteText = new Map<string, PersistedRemoteComposerDraftSnapshot>();
     for (const { localKey, snapshot } of readPersistedRemoteComposerDrafts(prefix)) {
       if (!isOwnerGenerationCurrent(ownerId, generation)) return;
+      if (localKey === NEW_MAKER_DRAFT_KEY) continue;
+      const remoteNewDevice = parseRemoteNewMakerDraftKey(localKey);
+      const knownDevice = remoteNewDevice ?? adapter.resolveRemoteSessionDeviceId?.(localKey);
+      if (snapshot.sessionKey !== (remoteNewDevice ? COMPOSER_DRAFT_NEW_SESSION_KEY : localKey) ||
+          (knownDevice && snapshot.deviceId !== knownDevice)) continue;
       const key = `${prefix}${localKey}`;
       const revKey = hostRevisionKey(key, snapshot.deviceId);
       knownRemoteDeviceByKey.set(key, snapshot.deviceId);
-      if (snapshot.dirtyText || snapshot.pendingClear) persistedRemoteEdits.set(localKey, snapshot.deviceId);
+      const legacyDraft = legacy.get(localKey);
+      const hasCurrentText = snapshot.dirtyText || snapshot.pendingClear ||
+        (snapshot.text !== null && (!legacyDraft || snapshot.updatedAt >= legacyDraft.updatedAt));
+      if (legacyDraft && hasCurrentText) persistedRemoteText.set(localKey, snapshot);
       if (snapshot.revision > 0) {
         lastRevisionByKey.set(revKey, Math.max(lastRevisionByKey.get(revKey) ?? 0, snapshot.revision));
       }
@@ -1129,7 +1140,7 @@ export function createComposerDraftSyncBridge(adapter: DraftSyncAdapter) {
           updatedAt: snapshot.updatedAt,
         });
       }
-      if (snapshot.text && (!snapshot.pendingClear || snapshot.dirtyText)) {
+      if (hasCurrentText && snapshot.text && (!snapshot.pendingClear || snapshot.dirtyText)) {
         const existing = adapter.getDraftSnapshot(localKey);
         if (!existing.text) {
           adapter.applySyncedState(localKey, {
@@ -1143,10 +1154,9 @@ export function createComposerDraftSyncBridge(adapter: DraftSyncAdapter) {
 
     const api = window.electronAPI!.composerDraft!;
     try {
-      const legacy = readPersistedComposerDrafts(prefix);
-      if (legacy.length > 0) {
-        const localLegacy: typeof legacy = [];
-        for (const item of legacy) {
+      if (legacy.size > 0) {
+        const localLegacy: PersistedComposerDraft[] = [];
+        for (const item of legacy.values()) {
           if (!isOwnerGenerationCurrent(ownerId, generation)) return;
           const localKey = item.sessionId;
           const key = `${prefix}${localKey}`;
@@ -1162,6 +1172,11 @@ export function createComposerDraftSyncBridge(adapter: DraftSyncAdapter) {
             const remoteSessionKey = remoteNewDevice ? COMPOSER_DRAFT_NEW_SESSION_KEY : localKey;
             knownRemoteDeviceByKey.set(key, remoteDeviceId);
             legacyRemoteDeviceByKey.set(key, remoteDeviceId);
+            const stored = persistedRemoteText.get(localKey);
+            if (stored?.deviceId === remoteDeviceId && stored.sessionKey === remoteSessionKey) {
+              retireRemoteLegacyDraft(key, localKey, remoteDeviceId);
+              continue;
+            }
             if (!dirtyRemoteTextByKey.has(key) && !pendingRemoteClearsByKey.has(key)) {
               const plain = composerDocumentToPlainText(item.text);
               dirtyRemoteTextByKey.set(key, {
@@ -1190,8 +1205,6 @@ export function createComposerDraftSyncBridge(adapter: DraftSyncAdapter) {
                   targetDeviceId: remoteDeviceId,
                 });
               }
-            } else if (persistedRemoteEdits.get(localKey) === remoteDeviceId) {
-              retireRemoteLegacyDraft(key, localKey, remoteDeviceId);
             }
           } else {
             localLegacy.push(item);

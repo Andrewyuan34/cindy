@@ -18,6 +18,7 @@ import {
 } from '@/lib/composerDraftSyncBridge';
 import {
   writePersistedComposerDraft,
+  writePersistedRemoteComposerDraft,
   readPersistedComposerDrafts,
   readPersistedRemoteComposerDrafts,
 } from '@/lib/composerDraftPersistence';
@@ -1957,6 +1958,88 @@ describe('composerDraftSyncBridge', () => {
 
     expect(readPersistedRemoteComposerDrafts(ownerPrefix)).toEqual([{ localKey: sessionKey, snapshot }]);
     expect(readPersistedComposerDrafts(ownerPrefix)).toEqual([{ sessionId: sessionKey, text: original, updatedAt }]);
+  });
+
+  it.each(['newer', 'older', 'other device', 'attachment removal'] as const)(
+    'chooses the correct text when a retained legacy draft and a %s snapshot coexist',
+    async (variant) => {
+      const sessionKey = 'remote-sess-legacy-clean';
+      const key = `${ownerPrefix}${sessionKey}`;
+      const updatedAt = Date.now() - 100;
+      const original = plainTextToComposerDocument('legacy text');
+      const replacement = plainTextToComposerDocument('persisted remote text');
+      expect(writePersistedComposerDraft(key, original, updatedAt)).toBe(true);
+      expect(writePersistedRemoteComposerDraft(key, {
+        v: 1,
+        deviceId: variant === 'other device' ? 'another-device' : 'mac-mini',
+        sessionKey,
+        text: variant === 'attachment removal' ? null : replacement,
+        updatedAt: updatedAt + (variant === 'older' ? -1 : 1),
+        revision: 2,
+        ...(variant === 'attachment removal' ? { pendingRemovedAttachmentIds: ['removed-attachment'] } : {}),
+      })).toBe(true);
+      const quota = vi.spyOn(Storage.prototype, 'setItem').mockImplementation(() => {
+        throw new DOMException('localStorage quota exceeded', 'QuotaExceededError');
+      });
+      remoteInvoke.mockRejectedValue(new Error('[NOT_CONNECTED] offline'));
+      try {
+        const bridge = createBridge();
+        await bridge.hydrateOwner(ownerId, ownerPrefix);
+        await bridge.syncRemoteDraft('mac-mini', sessionKey);
+
+        const usesSnapshot = variant === 'newer';
+        expect(activeText.get(sessionKey)).toEqual(usesSnapshot ? replacement : original);
+        expect(readPersistedComposerDrafts(ownerPrefix)).toEqual(usesSnapshot ? [] : [
+          { sessionId: sessionKey, text: original, updatedAt },
+        ]);
+        const textWrites = remoteInvoke.mock.calls.flatMap(([, channel, args]) => {
+          const mutation = args[0] as ComposerDraftMutation;
+          return channel === COMPOSER_DRAFT_MUTATE_CHANNEL && mutation.op === 'setText' ? [mutation.text] : [];
+        });
+        expect(textWrites).toEqual(usesSnapshot ? [] : ['legacy text']);
+        expect(remoteInvoke).toHaveBeenCalledWith('mac-mini', COMPOSER_DRAFT_GET_CHANNEL, [sessionKey]);
+      } finally {
+        quota.mockRestore();
+      }
+    },
+  );
+
+  it.each([false, true])('invalidates superseded text on an offline empty edit (concurrent edit: %s)', async (concurrentEdit) => {
+    const sessionKey = 'remote-sess-legacy-empty';
+    const key = `${ownerPrefix}${sessionKey}`;
+    const storageKey = `cindy.remoteComposerDraft.v1:${key}`;
+    const original = plainTextToComposerDocument('legacy text');
+    const replacement = plainTextToComposerDocument('concurrent newer text');
+    const updatedAt = Date.now() - 100;
+    expect(writePersistedComposerDraft(key, original, updatedAt)).toBe(true);
+    const preserved = { v: 1, deviceId: 'mac-mini', sessionKey, text: original, updatedAt, revision: 2, dirtyText: true };
+    const setItem = Storage.prototype.setItem;
+    let attempts = 0;
+    const quota = vi.spyOn(Storage.prototype, 'setItem').mockImplementation(function (this: Storage, storageId) {
+      expect(storageId).toBe(storageKey);
+      attempts++;
+      if (attempts === 1 || (attempts === 2 && concurrentEdit)) {
+        setItem.call(this, storageKey, JSON.stringify(attempts === 1 ? preserved : {
+          ...preserved, text: replacement, updatedAt: Date.now() + 1,
+        }));
+      }
+      throw new DOMException('localStorage quota exceeded', 'QuotaExceededError');
+    });
+    remoteInvoke.mockRejectedValue(new Error('[NOT_CONNECTED] offline'));
+    const bridge = createBridge();
+    try {
+      await bridge.hydrateOwner(ownerId, ownerPrefix);
+      expect(readPersistedRemoteComposerDrafts(ownerPrefix)[0]?.snapshot.text).toEqual(original);
+      await bridge.pushText(sessionKey, plainTextToComposerDocument(''));
+      expect(readPersistedComposerDrafts(ownerPrefix)).toEqual([]);
+
+      bridge.resetForTest();
+      activeText.clear();
+      await createBridge().hydrateOwner(ownerId, ownerPrefix);
+      expect(activeText.get(sessionKey) ?? null).toEqual(concurrentEdit ? replacement : null);
+    } finally {
+      quota.mockRestore();
+    }
   });
 
   it('preserves unsynced local text when removeAttachment broadcasts draft=null', async () => {

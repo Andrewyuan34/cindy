@@ -327,21 +327,37 @@ export function writePersistedRemoteComposerDraft(
   const store = storage();
   if (!store) return false;
   const key = remoteStorageKeyFor(ownerScopedKey);
+  const clearsText = snapshot.dirtyText && snapshot.text === null;
+  let previousRaw: string | null = null;
+  let nextValue: string | undefined;
   try {
+    if (clearsText) previousRaw = store.getItem(key);
     const value = JSON.stringify(snapshot);
-    if (value.length * 2 > COMPOSER_DRAFT_MAX_BYTES) {
+    if (value.length * 2 <= COMPOSER_DRAFT_MAX_BYTES) {
+      nextValue = value;
+      store.setItem(key, value);
+      return true;
+    }
+  } catch {
+  }
+  try {
+    if (!clearsText) {
       if (!preserveExistingOnFailure) store.removeItem(key);
       return false;
     }
-    store.setItem(key, value);
-    return true;
-  } catch {
-    try {
-      if (!preserveExistingOnFailure) store.removeItem(key);
-    } catch {
+    const previous = previousRaw && parseStoredRemoteSnapshot(previousRaw);
+    if (previous && previous.text && previous.deviceId === snapshot.deviceId &&
+        previous.sessionKey === snapshot.sessionKey &&
+        store.getItem(key) === previousRaw) {
+      store.removeItem(key);
+      if (nextValue !== undefined && store.getItem(key) === null) {
+        store.setItem(key, nextValue);
+        return true;
+      }
     }
-    return false;
+  } catch {
   }
+  return false;
 }
 
 export function removePersistedRemoteComposerDraft(ownerScopedKey: string): void {
