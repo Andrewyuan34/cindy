@@ -1,0 +1,25 @@
+{
+  "platform": "darwin",
+  "browser": "156.0.8078.4",
+  "variant": {
+    "label": "before",
+    "ref": "41b7bf1ebe"
+  },
+  "receipt": {
+    "visibleBeforeManualRead": "QA Route Old\n1 source · In order · Medium",
+    "manualReread": true,
+    "calls": [
+      {
+        "op": "read"
+      },
+      {
+        "op": "write",
+        "diskName": "QA Route New"
+      },
+      {
+        "op": "read"
+      }
+    ],
+    "diskName": "QA Route New"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "platform": "darwin",
+  "browser": "156.0.8078.4",
+  "variant": {
+    "label": "after",
+    "ref": "6a8c9de27998818e21cf4652763b4b6cf742c700"
+  },
+  "receipt": {
+    "visibleAfterWrite": "QA Route New\n1 source · In order · Medium",
+    "manualReread": false,
+    "calls": [
+      {
+        "op": "read"
+      },
+      {
+        "op": "write",
+        "diskName": "QA Route New"
+      },
+      {
+        "op": "push",
+        "channel": "maker:provider:changed",
+        "ownerStamp": {
+          "dataOwnerId": "qa-owner",
+          "ownerGeneration": 1
+        },
+        "diskName": "QA Route New"
+      },
+      {
+        "op": "read"
+      }
+    ],
+    "diskName": "QA Route New"
+  }
+}
