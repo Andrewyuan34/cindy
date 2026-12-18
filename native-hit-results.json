@@ -1,0 +1,1386 @@
+{
+  "platform": "darwin",
+  "electron": "42.11.16",
+  "chromium": "148.0.7778.280",
+  "method": "NSView hitTest on hidden Electron BrowserWindow; CDP pointer dispatch to that window only at native renderer points. Synthetic data, no external network or OS input.",
+  "results": [
+    {
+      "role": "before",
+      "theme": "light",
+      "hidden": true,
+      "focused": false,
+      "inbox": {
+        "name": "messages",
+        "headerStart": 32,
+        "strip": {
+          "x": 0,
+          "y": 0,
+          "width": 620,
+          "height": 50,
+          "top": 0,
+          "right": 620,
+          "bottom": 50,
+          "left": 0
+        },
+        "blank": [
+          {
+            "x": 120,
+            "y": 16,
+            "native": "window-drag"
+          },
+          {
+            "x": 120,
+            "y": 38,
+            "native": "window-drag"
+          },
+          {
+            "x": 375,
+            "y": 16,
+            "native": "window-drag"
+          },
+          {
+            "x": 375,
+            "y": 38,
+            "native": "window-drag"
+          },
+          {
+            "x": 261,
+            "y": 38,
+            "native": "window-drag"
+          }
+        ],
+        "buttons": [
+          {
+            "key": "peerInbox.people.title",
+            "label": "People",
+            "box": {
+              "x": 231,
+              "y": 32,
+              "width": 28,
+              "height": 28,
+              "top": 32,
+              "right": 259,
+              "bottom": 60,
+              "left": 231
+            },
+            "appRegion": "none",
+            "expanded": null,
+            "blockedRows": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "clickablePixels": 280,
+            "grid": [
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+            ]
+          },
+          {
+            "key": "peerInbox.settings.title",
+            "label": "Message settings",
+            "box": {
+              "x": 263,
+              "y": 32,
+              "width": 28,
+              "height": 28,
+              "top": 32,
+              "right": 291,
+              "bottom": 60,
+              "left": 263
+            },
+            "appRegion": "none",
+            "expanded": "false",
+            "blockedRows": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "clickablePixels": 280,
+            "grid": [
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+            ]
+          }
+        ]
+      },
+      "people": {
+        "name": "people",
+        "headerStart": 32,
+        "strip": {
+          "x": 0,
+          "y": 0,
+          "width": 620,
+          "height": 50,
+          "top": 0,
+          "right": 620,
+          "bottom": 50,
+          "left": 0
+        },
+        "blank": [
+          {
+            "x": 120,
+            "y": 16,
+            "native": "window-drag"
+          },
+          {
+            "x": 120,
+            "y": 38,
+            "native": "window-drag"
+          },
+          {
+            "x": 375,
+            "y": 16,
+            "native": "window-drag"
+          },
+          {
+            "x": 375,
+            "y": 38,
+            "native": "window-drag"
+          },
+          {
+            "x": 261,
+            "y": 38,
+            "native": "window-drag"
+          }
+        ],
+        "buttons": [
+          {
+            "key": "peerInbox.people.back",
+            "label": "Back to Messages",
+            "box": {
+              "x": 8,
+              "y": 32,
+              "width": 28,
+              "height": 28,
+              "top": 32,
+              "right": 36,
+              "bottom": 60,
+              "left": 8
+            },
+            "appRegion": "none",
+            "expanded": null,
+            "blockedRows": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "clickablePixels": 280,
+            "grid": [
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+            ]
+          },
+          {
+            "key": "peerInbox.people.add",
+            "label": "Add someone",
+            "box": {
+              "x": 263,
+              "y": 32,
+              "width": 28,
+              "height": 28,
+              "top": 32,
+              "right": 291,
+              "bottom": 60,
+              "left": 263
+            },
+            "appRegion": "none",
+            "expanded": "false",
+            "blockedRows": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "clickablePixels": 280,
+            "grid": [
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+            ]
+          }
+        ]
+      },
+      "actions": {
+        "settings": {
+          "row": 24,
+          "opened": true,
+          "topRowNativeInput": "window-drag"
+        },
+        "people": {
+          "row": 24,
+          "opened": true,
+          "topRowNativeInput": "window-drag"
+        },
+        "add": {
+          "row": 24,
+          "opened": true,
+          "topRowNativeInput": "window-drag"
+        },
+        "back": {
+          "row": 24,
+          "opened": true,
+          "topRowNativeInput": "window-drag"
+        }
+      }
+    },
+    {
+      "role": "before",
+      "theme": "dark",
+      "hidden": true,
+      "focused": false,
+      "inbox": {
+        "name": "messages",
+        "headerStart": 32,
+        "strip": {
+          "x": 0,
+          "y": 0,
+          "width": 620,
+          "height": 50,
+          "top": 0,
+          "right": 620,
+          "bottom": 50,
+          "left": 0
+        },
+        "blank": [
+          {
+            "x": 120,
+            "y": 16,
+            "native": "window-drag"
+          },
+          {
+            "x": 120,
+            "y": 38,
+            "native": "window-drag"
+          },
+          {
+            "x": 375,
+            "y": 16,
+            "native": "window-drag"
+          },
+          {
+            "x": 375,
+            "y": 38,
+            "native": "window-drag"
+          },
+          {
+            "x": 261,
+            "y": 38,
+            "native": "window-drag"
+          }
+        ],
+        "buttons": [
+          {
+            "key": "peerInbox.people.title",
+            "label": "People",
+            "box": {
+              "x": 231,
+              "y": 32,
+              "width": 28,
+              "height": 28,
+              "top": 32,
+              "right": 259,
+              "bottom": 60,
+              "left": 231
+            },
+            "appRegion": "none",
+            "expanded": null,
+            "blockedRows": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "clickablePixels": 280,
+            "grid": [
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+            ]
+          },
+          {
+            "key": "peerInbox.settings.title",
+            "label": "Message settings",
+            "box": {
+              "x": 263,
+              "y": 32,
+              "width": 28,
+              "height": 28,
+              "top": 32,
+              "right": 291,
+              "bottom": 60,
+              "left": 263
+            },
+            "appRegion": "none",
+            "expanded": "false",
+            "blockedRows": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "clickablePixels": 280,
+            "grid": [
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+            ]
+          }
+        ]
+      },
+      "people": {
+        "name": "people",
+        "headerStart": 32,
+        "strip": {
+          "x": 0,
+          "y": 0,
+          "width": 620,
+          "height": 50,
+          "top": 0,
+          "right": 620,
+          "bottom": 50,
+          "left": 0
+        },
+        "blank": [
+          {
+            "x": 120,
+            "y": 16,
+            "native": "window-drag"
+          },
+          {
+            "x": 120,
+            "y": 38,
+            "native": "window-drag"
+          },
+          {
+            "x": 375,
+            "y": 16,
+            "native": "window-drag"
+          },
+          {
+            "x": 375,
+            "y": 38,
+            "native": "window-drag"
+          },
+          {
+            "x": 261,
+            "y": 38,
+            "native": "window-drag"
+          }
+        ],
+        "buttons": [
+          {
+            "key": "peerInbox.people.back",
+            "label": "Back to Messages",
+            "box": {
+              "x": 8,
+              "y": 32,
+              "width": 28,
+              "height": 28,
+              "top": 32,
+              "right": 36,
+              "bottom": 60,
+              "left": 8
+            },
+            "appRegion": "none",
+            "expanded": null,
+            "blockedRows": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "clickablePixels": 280,
+            "grid": [
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+            ]
+          },
+          {
+            "key": "peerInbox.people.add",
+            "label": "Add someone",
+            "box": {
+              "x": 263,
+              "y": 32,
+              "width": 28,
+              "height": 28,
+              "top": 32,
+              "right": 291,
+              "bottom": 60,
+              "left": 263
+            },
+            "appRegion": "none",
+            "expanded": "false",
+            "blockedRows": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "clickablePixels": 280,
+            "grid": [
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "DDDDDDDDDDDDDDDDDDDDDDDDDDDD",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+            ]
+          }
+        ]
+      },
+      "actions": {
+        "settings": {
+          "row": 24,
+          "opened": true,
+          "topRowNativeInput": "window-drag"
+        },
+        "people": {
+          "row": 24,
+          "opened": true,
+          "topRowNativeInput": "window-drag"
+        },
+        "add": {
+          "row": 24,
+          "opened": true,
+          "topRowNativeInput": "window-drag"
+        },
+        "back": {
+          "row": 24,
+          "opened": true,
+          "topRowNativeInput": "window-drag"
+        }
+      }
+    },
+    {
+      "role": "after",
+      "theme": "light",
+      "hidden": true,
+      "focused": false,
+      "inbox": {
+        "name": "messages",
+        "headerStart": 32,
+        "strip": {
+          "x": 0,
+          "y": 0,
+          "width": 620,
+          "height": 50,
+          "top": 0,
+          "right": 620,
+          "bottom": 50,
+          "left": 0
+        },
+        "blank": [
+          {
+            "x": 120,
+            "y": 16,
+            "native": "window-drag"
+          },
+          {
+            "x": 120,
+            "y": 38,
+            "native": "window-drag"
+          },
+          {
+            "x": 375,
+            "y": 16,
+            "native": "window-drag"
+          },
+          {
+            "x": 375,
+            "y": 38,
+            "native": "window-drag"
+          },
+          {
+            "x": 261,
+            "y": 38,
+            "native": "window-drag"
+          }
+        ],
+        "buttons": [
+          {
+            "key": "peerInbox.people.title",
+            "label": "People",
+            "box": {
+              "x": 231,
+              "y": 32,
+              "width": 28,
+              "height": 28,
+              "top": 32,
+              "right": 259,
+              "bottom": 60,
+              "left": 231
+            },
+            "appRegion": "no-drag",
+            "expanded": null,
+            "blockedRows": [],
+            "clickablePixels": 784,
+            "grid": [
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+            ]
+          },
+          {
+            "key": "peerInbox.settings.title",
+            "label": "Message settings",
+            "box": {
+              "x": 263,
+              "y": 32,
+              "width": 28,
+              "height": 28,
+              "top": 32,
+              "right": 291,
+              "bottom": 60,
+              "left": 263
+            },
+            "appRegion": "no-drag",
+            "expanded": "false",
+            "blockedRows": [],
+            "clickablePixels": 784,
+            "grid": [
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+            ]
+          }
+        ]
+      },
+      "people": {
+        "name": "people",
+        "headerStart": 32,
+        "strip": {
+          "x": 0,
+          "y": 0,
+          "width": 620,
+          "height": 50,
+          "top": 0,
+          "right": 620,
+          "bottom": 50,
+          "left": 0
+        },
+        "blank": [
+          {
+            "x": 120,
+            "y": 16,
+            "native": "window-drag"
+          },
+          {
+            "x": 120,
+            "y": 38,
+            "native": "window-drag"
+          },
+          {
+            "x": 375,
+            "y": 16,
+            "native": "window-drag"
+          },
+          {
+            "x": 375,
+            "y": 38,
+            "native": "window-drag"
+          },
+          {
+            "x": 261,
+            "y": 38,
+            "native": "window-drag"
+          }
+        ],
+        "buttons": [
+          {
+            "key": "peerInbox.people.back",
+            "label": "Back to Messages",
+            "box": {
+              "x": 8,
+              "y": 32,
+              "width": 28,
+              "height": 28,
+              "top": 32,
+              "right": 36,
+              "bottom": 60,
+              "left": 8
+            },
+            "appRegion": "no-drag",
+            "expanded": null,
+            "blockedRows": [],
+            "clickablePixels": 784,
+            "grid": [
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+            ]
+          },
+          {
+            "key": "peerInbox.people.add",
+            "label": "Add someone",
+            "box": {
+              "x": 263,
+              "y": 32,
+              "width": 28,
+              "height": 28,
+              "top": 32,
+              "right": 291,
+              "bottom": 60,
+              "left": 263
+            },
+            "appRegion": "no-drag",
+            "expanded": "false",
+            "blockedRows": [],
+            "clickablePixels": 784,
+            "grid": [
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+            ]
+          }
+        ]
+      },
+      "actions": {
+        "settings": {
+          "row": 3,
+          "opened": true,
+          "topRowNativeInput": "renderer-click"
+        },
+        "people": {
+          "row": 3,
+          "opened": true,
+          "topRowNativeInput": "renderer-click"
+        },
+        "add": {
+          "row": 3,
+          "opened": true,
+          "topRowNativeInput": "renderer-click"
+        },
+        "back": {
+          "row": 3,
+          "opened": true,
+          "topRowNativeInput": "renderer-click"
+        }
+      }
+    },
+    {
+      "role": "after",
+      "theme": "dark",
+      "hidden": true,
+      "focused": false,
+      "inbox": {
+        "name": "messages",
+        "headerStart": 32,
+        "strip": {
+          "x": 0,
+          "y": 0,
+          "width": 620,
+          "height": 50,
+          "top": 0,
+          "right": 620,
+          "bottom": 50,
+          "left": 0
+        },
+        "blank": [
+          {
+            "x": 120,
+            "y": 16,
+            "native": "window-drag"
+          },
+          {
+            "x": 120,
+            "y": 38,
+            "native": "window-drag"
+          },
+          {
+            "x": 375,
+            "y": 16,
+            "native": "window-drag"
+          },
+          {
+            "x": 375,
+            "y": 38,
+            "native": "window-drag"
+          },
+          {
+            "x": 261,
+            "y": 38,
+            "native": "window-drag"
+          }
+        ],
+        "buttons": [
+          {
+            "key": "peerInbox.people.title",
+            "label": "People",
+            "box": {
+              "x": 231,
+              "y": 32,
+              "width": 28,
+              "height": 28,
+              "top": 32,
+              "right": 259,
+              "bottom": 60,
+              "left": 231
+            },
+            "appRegion": "no-drag",
+            "expanded": null,
+            "blockedRows": [],
+            "clickablePixels": 784,
+            "grid": [
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+            ]
+          },
+          {
+            "key": "peerInbox.settings.title",
+            "label": "Message settings",
+            "box": {
+              "x": 263,
+              "y": 32,
+              "width": 28,
+              "height": 28,
+              "top": 32,
+              "right": 291,
+              "bottom": 60,
+              "left": 263
+            },
+            "appRegion": "no-drag",
+            "expanded": "false",
+            "blockedRows": [],
+            "clickablePixels": 784,
+            "grid": [
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+            ]
+          }
+        ]
+      },
+      "people": {
+        "name": "people",
+        "headerStart": 32,
+        "strip": {
+          "x": 0,
+          "y": 0,
+          "width": 620,
+          "height": 50,
+          "top": 0,
+          "right": 620,
+          "bottom": 50,
+          "left": 0
+        },
+        "blank": [
+          {
+            "x": 120,
+            "y": 16,
+            "native": "window-drag"
+          },
+          {
+            "x": 120,
+            "y": 38,
+            "native": "window-drag"
+          },
+          {
+            "x": 375,
+            "y": 16,
+            "native": "window-drag"
+          },
+          {
+            "x": 375,
+            "y": 38,
+            "native": "window-drag"
+          },
+          {
+            "x": 261,
+            "y": 38,
+            "native": "window-drag"
+          }
+        ],
+        "buttons": [
+          {
+            "key": "peerInbox.people.back",
+            "label": "Back to Messages",
+            "box": {
+              "x": 8,
+              "y": 32,
+              "width": 28,
+              "height": 28,
+              "top": 32,
+              "right": 36,
+              "bottom": 60,
+              "left": 8
+            },
+            "appRegion": "no-drag",
+            "expanded": null,
+            "blockedRows": [],
+            "clickablePixels": 784,
+            "grid": [
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+            ]
+          },
+          {
+            "key": "peerInbox.people.add",
+            "label": "Add someone",
+            "box": {
+              "x": 263,
+              "y": 32,
+              "width": 28,
+              "height": 28,
+              "top": 32,
+              "right": 291,
+              "bottom": 60,
+              "left": 263
+            },
+            "appRegion": "no-drag",
+            "expanded": "false",
+            "blockedRows": [],
+            "clickablePixels": 784,
+            "grid": [
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+              "CCCCCCCCCCCCCCCCCCCCCCCCCCCC"
+            ]
+          }
+        ]
+      },
+      "actions": {
+        "settings": {
+          "row": 3,
+          "opened": true,
+          "topRowNativeInput": "renderer-click"
+        },
+        "people": {
+          "row": 3,
+          "opened": true,
+          "topRowNativeInput": "renderer-click"
+        },
+        "add": {
+          "row": 3,
+          "opened": true,
+          "topRowNativeInput": "renderer-click"
+        },
+        "back": {
+          "row": 3,
+          "opened": true,
+          "topRowNativeInput": "renderer-click"
+        }
+      }
+    }
+  ],
+  "baseline": "201ae432143e8810c0acc17b340dee5498ce729d",
+  "head": "8703f04743849acd498460186c96acdc8a7caa69"
+}
