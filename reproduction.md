@@ -1,6 +1,6 @@
 # OpenRouter image catalog reproduction
 
-Use a checkout of makecindy/cindy at `658266a9b23137066e62cd8a9541b89055be2cc7` with the repository dependencies installed and a headless Chromium available. The before side is `42f1e5092b4e589f939ba73dbb08c24dd71a7904`. Unzip this archive into `apps/desktop/scripts/fixtures/fb0158/` in the checkout.
+Use a checkout of makecindy/cindy at `4e36013acb5ba9a3e8c68952e05ba08efb250053` with the repository dependencies installed and a headless Chromium available. The before side is `42f1e5092b4e589f939ba73dbb08c24dd71a7904`. Unzip this archive into `apps/desktop/scripts/fixtures/fb0158/` in the checkout.
 
 From the repository root, run:
 
